@@ -1,0 +1,140 @@
+/* 3-mavzu — Mustaqillik arafasidagi ijtimoiy-siyosiy jarayonlar: qoʻshimcha oʻyinlar maʼlumoti */
+window.QOSHIMCHA = window.QOSHIMCHA || {};
+QOSHIMCHA.tarix3 = {
+  afsona: [
+    { mavzu: "Iqtisodiy inqiroz", gaplar: [
+      { t: "1985-yilda Oʻzbekiston SSSR paxtasining qariyb 70 foizini bergan.", s: true },
+      { t: "Paxta sugʻoriladigan yerlarning 60 foizigacha qismini egallagan.", s: true },
+      { t: "Xomashyoning 80 foizi qayta ishlanmay olib chiqib ketilgan.", s: true },
+      { t: "Oʻzbekistonda oʻrtacha ish haqi SSSRda eng yuqori boʻlgan.", s: false, izoh: "Aksincha, eng past koʻrsatkichlardan biri edi: 145 rubl, ittifoqda 190 rubl." } ] },
+    { mavzu: "Qayta qurish", gaplar: [
+      { t: "«Qayta qurish»ni 1985-yilda Mixail Gorbachyov boshlagan.", s: true },
+      { t: "U uch bosqichda amalga oshirilgan.", s: true },
+      { t: "Oshkoralik tufayli korrupsiya ochiq muhokama qilina boshlagan.", s: true },
+      { t: "«Qayta qurish» davrida Navroʻz rasmiy bayram deb eʼlon qilingan.", s: false, izoh: "1986-yilda Navroʻz taqiqlanib, oʻrniga Navbahor joriy etilgan." } ] },
+    { mavzu: "«Paxta ishi»", gaplar: [
+      { t: "Tergov guruhiga Gdlyan va Ivanov rahbarlik qilgan.", s: true },
+      { t: "1978–1983-yillarda 4,5 million tonna paxta qoʻshib yozilgan.", s: true },
+      { t: "Markazdan yuborilgan kadrlarni xalq «desantchilar» deb atagan.", s: true },
+      { t: "«Paxta ishi» tergovi qonunga toʻliq rioya qilib olib borilgan.", s: false, izoh: "Tergov qiynoqlar, majburiy iqrorlar va soxta dalillar bilan kechgan." } ] },
+    { mavzu: "XVI plenum", gaplar: [
+      { t: "XVI plenum 1984-yil 23-iyunda boʻlgan.", s: true },
+      { t: "Plenumda Moskvadan Ye.K. Ligachyov ishtirok etgan.", s: true },
+      { t: "Plenumdan keyin «Paxta ishi» repressiyalari boshlangan.", s: true },
+      { t: "XVI plenum Oʻzbekiston mustaqilligini eʼlon qilgan.", s: false, izoh: "Plenum oʻzbek xalqini kamsitish kampaniyasiga asos solgan." } ] },
+    { mavzu: "Orol fojiasi", gaplar: [
+      { t: "Orol suv sathi 56 metrdan 13 metrgacha pasaygan.", s: true },
+      { t: "Daryo suvlari paxta dalalarini sugʻorishga sarflangan.", s: true },
+      { t: "Orolboʻyida kasallanish, ayniqsa bolalarda, oshgan.", s: true },
+      { t: "1960–1985-yillarda Orol maydoni ikki baravar kattalashgan.", s: false, izoh: "Aksincha, maydoni qariyb 40 foizga qisqargan." } ] },
+    { mavzu: "1989-yil", gaplar: [
+      { t: "1989-yil iyunda Fargʻona vodiysida fojiali voqealar boʻlgan.", s: true },
+      { t: "1989-yil 23-iyunda Islom Karimov birinchi kotib etib tayinlangan.", s: true },
+      { t: "1989-yil 21-oktabrda davlat tili toʻgʻrisidagi qonun qabul qilingan.", s: true },
+      { t: "1989-yilda SSSR rasman tarqatib yuborilgan.", s: false, izoh: "SSSR 1991-yil dekabrida tugatilgan." } ] },
+    { mavzu: "Milliy uygʻonish", gaplar: [
+      { t: "1980-yillarda oʻzbek tiliga davlat tili maqomini berish talab qilingan.", s: true },
+      { t: "Navoiy, Bobur va jadidlar nomlarini tiklash masalasi koʻtarilgan.", s: true },
+      { t: "«Birlik» harakati 1988-yilda tuzilgan.", s: true },
+      { t: "Milliy uygʻonish faqat 2010-yillarda boshlangan.", s: false, izoh: "Milliy oʻzlikni anglash 1980-yillarda kuchaygan." } ] },
+    { mavzu: "Deklaratsiya", gaplar: [
+      { t: "Davlat suvereniteti Deklaratsiyasi 1990-yil 20-iyunda qabul qilingan.", s: true },
+      { t: "Deklaratsiya 12 ta banddan iborat.", s: true },
+      { t: "U respublika qonunlarining ittifoq qonunlaridan ustunligini belgilagan.", s: true },
+      { t: "Deklaratsiya respublikaning gerb va bayroq taʼsis etishini taqiqlagan.", s: false, izoh: "8-moddaga koʻra respublika oʻz gerb, bayroq va madhiyasini taʼsis etadi." } ] },
+    { mavzu: "GKChP", gaplar: [
+      { t: "GKChP 1991-yil 19-avgustda tuzilgan.", s: true },
+      { t: "Moskvada qarshilikka Boris Yeltsin boshchilik qilgan.", s: true },
+      { t: "21-avgustga kelib putch barbod boʻlgan.", s: true },
+      { t: "Islom Karimov GKChPni toʻliq qoʻllab-quvvatlagan.", s: false, izoh: "21-avgustdagi farmon bilan GKChP qarorlari konstitutsiyaga zid deb eʼlon qilingan." } ] },
+    { mavzu: "SSSR tugashi", gaplar: [
+      { t: "1991-yil 31-avgustda Oʻzbekiston mustaqilligi eʼlon qilingan.", s: true },
+      { t: "1991-yil dekabrida Belovejskaya Pushchada MDH tuzilgan.", s: true },
+      { t: "Putchdan keyin KPSS faoliyati toʻxtatilgan.", s: true },
+      { t: "GKChP magʻlubiyati Markazni yanada kuchaytirgan.", s: false, izoh: "Aksincha, Markazga ishonch butunlay yoʻqolgan." } ] }
+  ],
+  konvertlar: [
+    { j: "Mixail Gorbachyov", x: ["Boris Yeltsin", "Leonid Brejnev", "Yuriy Andropov"], i: ["GKChP uni «sogʻligʻi sababli» chetlatgan.", "Oshkoralik va demokratlashtirish tarafdori.", "1985-yilda «Qayta qurish»ni boshlagan."] },
+    { j: "Sharof Rashidov", x: ["Rashidjon Nishonov", "Islom Karimov", "Yoʻldosh Oxunboboyev"], i: ["1983-yilda vafot etgan.", "Uning davrida qoʻshib yozishlar avj olgan.", "1959–1983-yillarda Kompartiya MQ birinchi kotibi."] },
+    { j: "Islom Karimov", x: ["Sharof Rashidov", "Rashidjon Nishonov", "Boris Yeltsin"], i: ["GKChP qarorlarini konstitutsiyaga zid deb eʼlon qilgan.", "«Biz endi avvalgidek yashay olmaymiz» degan.", "1989-yil 23-iyunda birinchi kotib etib tayinlangan."] },
+    { j: "Boris Yeltsin", x: ["Mixail Gorbachyov", "Gennadiy Yanayev", "Dmitriy Yazov"], i: ["«Oq uy» oldidagi mitinglarga boshchilik qilgan.", "Fuqarolarni tinch qarshilikka chaqirgan.", "RSFSR Prezidenti, putchga qarshi kurashgan."] },
+    { j: "Gdlyan va Ivanov", x: ["Yanayev va Pavlov", "Yazov va Kryuchkov", "Gorbachyov va Yeltsin"], i: ["1983-yil avgustda ish boshlagan.", "Tergovni qiynoq va soxta dalillar bilan olib borgan.", "«Paxta ishi» tergov guruhi rahbarlari."] },
+    { j: "«Paxta ishi»", x: ["GKChP", "«Qayta qurish»", "Deklaratsiya"], i: ["800 dan ortiq jinoyat ishi qoʻzgʻatilgan.", "Yana bir nomi — «Oʻzbek ishi».", "Paxta sohasidagi qoʻshib yozishlar tergovi."] },
+    { j: "«Qayta qurish»", x: ["«Paxta ishi»", "GKChP", "Kollektivlashtirish"], i: ["Uch bosqichda oʻtkazilgan.", "Oshkoralik va demokratlashtirishni oʻz ichiga olgan.", "1985-yilda Gorbachyov boshlagan siyosat."] },
+    { j: "Orol dengizi", x: ["Kaspiy dengizi", "Issiqkoʻl", "Qora dengiz"], i: ["Suv sathi 56 metrdan 13 metrgacha tushgan.", "Baliqchilik deyarli yoʻq boʻlgan.", "Amudaryo va Sirdaryo quyiladigan, qurib borayotgan dengiz."] },
+    { j: "Navroʻz", x: ["Navbahor", "Mehrjon", "Yangi yil"], i: ["1986-yilda taqiqlangan.", "Oʻrniga boshqa bayram joriy etilgan.", "21-martda nishonlanadigan bahor bayrami."] },
+    { j: "«Birlik»", x: ["«Desant»", "KPSS", "GKChP"], i: ["Demokratlashtirish va ekologiyani himoya qilgan.", "Milliy tiklanish tarafdori boʻlgan.", "1988-yilda tuzilgan jamoat harakati."] },
+    { j: "Deklaratsiya", x: ["Konstitutsiya", "Farmon", "Ittifoq shartnomasi"], i: ["12 ta banddan iborat.", "Respublika qonunlarini ittifoq qonunlaridan ustun qoʻygan.", "1990-yil 20-iyunda qabul qilingan suverenitet hujjati."] },
+    { j: "GKChP", x: ["KPSS", "MDH", "«Birlik»"], i: ["Aʼzolari: Yanayev, Pavlov, Yazov, Kryuchkov.", "Moskvaga tanklar olib chiqqan.", "1991-yil 19-avgustdagi favqulodda holat qoʻmitasi."] },
+    { j: "MDH", x: ["BMT", "GKChP", "SSSR"], i: ["Rossiya, Ukraina va Belarus rahbarlari tuzgan.", "Belovejskaya Pushchada imzolangan bitim.", "Mustaqil Davlatlar Hamdoʻstligi."] },
+    { j: "Qoʻqon", x: ["Quvasoy", "Toshloq", "Margʻilon"], i: ["1989-yil 7–8-iyunda qonli voqealar boʻlgan shahar.", "Mitingchilar kimyo zavodini yopishni talab qilgan.", "1917-yilda muxtoriyat eʼlon qilingan shahar."] }
+  ],
+  voqealar: [
+    { t: "Sharof Rashidov birinchi kotib boʻldi", v: 1959, y: "1959-yil" },
+    { t: "SSSR Konstitutsiyasi qabul qilindi", v: 1977, y: "1977-yil" },
+    { t: "Brejnev vafot etdi", v: 1982.86, y: "1982-yil 10-noyabr" },
+    { t: "Siyosiy byuro paxta firibgarliklarini tergov qilish haqida qaror qabul qildi", v: 1983.1, y: "1983-yil fevral" },
+    { t: "Gdlyan va Ivanov tergov guruhi tuzildi", v: 1983.3, y: "1983-yil aprel" },
+    { t: "Sharof Rashidov vafot etdi", v: 1983.8, y: "1983-yil" },
+    { t: "Kompartiya MQ XVI plenumi boʻldi", v: 1984.47, y: "1984-yil 23-iyun" },
+    { t: "«Qayta qurish» boshlandi", v: 1985.3, y: "1985-yil bahor" },
+    { t: "Navroʻz bayrami taqiqlandi", v: 1986.25, y: "1986-yil bahor" },
+    { t: "«Qayta qurish»ning ikkinchi bosqichi boshlandi", v: 1987.5, y: "1987-yil yoz" },
+    { t: "«Birlik» harakati tuzildi", v: 1988.8, y: "1988-yil" },
+    { t: "Quvasoyda tartibsizliklar boʻldi", v: 1989.39, y: "1989-yil 23-may" },
+    { t: "Islom Karimov birinchi kotib etib tayinlandi", v: 1989.48, y: "1989-yil 23-iyun" },
+    { t: "Davlat tili toʻgʻrisidagi qonun qabul qilindi", v: 1989.8, y: "1989-yil 21-oktabr" },
+    { t: "Davlat suvereniteti toʻgʻrisidagi Deklaratsiya qabul qilindi", v: 1990.47, y: "1990-yil 20-iyun" },
+    { t: "GKChP tuzildi", v: 1991.63, y: "1991-yil 19-avgust" },
+    { t: "Oʻzbekiston mustaqilligi eʼlon qilindi", v: 1991.66, y: "1991-yil 31-avgust" },
+    { t: "«Paxta ishi» boʻyicha sudlanganlar afv etildi", v: 1991.98, y: "1991-yil 25-dekabr" }
+  ],
+  sozlar: [
+    { s: "Gorbachyov boshlagan siyosatning bir tamoyili — muammolarni ochiq aytish", j: "OSHKORALIK" },
+    { s: "Bitta ekinga ixtisoslashgan xoʻjalik", j: "MONOKULTURA" },
+    { s: "Qurib borayotgan dengiz", j: "OROL" },
+    { s: "Taqiqlangan bahor bayrami", j: "NAVROʻZ" },
+    { s: "Navroʻz oʻrniga joriy etilgan bayram", j: "NAVBAHOR" },
+    { s: "1990-yil 20-iyunda qabul qilingan hujjat", j: "DEKLARATSIYA" },
+    { s: "Davlatning oʻz ishlarini mustaqil hal qilishi", j: "SUVERENITET" },
+    { s: "Markazdan yuborilgan kadrlarning laqabi", j: "DESANTCHILAR" },
+    { s: "1988-yilda tuzilgan xalq harakati", j: "BIRLIK" },
+    { s: "SSSR oʻrnida tuzilgan hamdoʻstlik", j: "MDH" },
+    { s: "Davlat toʻntarishiga urinish", j: "PUTCH" },
+    { s: "Mitingchilar yopishni talab qilgan zavod turi", j: "KIMYO" },
+    { s: "Orolga quyiladigan daryolardan biri", j: "AMUDARYO" },
+    { s: "Paxta ishi yana shunday ataladi: «… ishi»", j: "OʻZBEK" },
+    { s: "Jazodan ozod qilish, kechirish", j: "AFV" }
+  ],
+  taxminlar: [
+    { s: "«Qayta qurish» qaysi yili boshlangan?", j: 1985 },
+    { s: "1985-yilda Oʻzbekiston SSSR paxtasining necha foizini bergan?", j: 70 },
+    { s: "Oʻzbekistonda oʻrtacha ish haqi (1985) necha rubl boʻlgan?", j: 145 },
+    { s: "Umumittifoq oʻrtacha ish haqi (1985) necha rubl boʻlgan?", j: 190 },
+    { s: "Xomashyoning necha foizi qayta ishlanmay olib chiqilgan?", j: 80 },
+    { s: "Orol suv sathi dastlab necha metr boʻlgan?", j: 56 },
+    { s: "Orol suv sathi necha metrgacha pasaygan?", j: 13 },
+    { s: "«Paxta ishi» boʻyicha nechtadan ortiq jinoyat ishi qoʻzgʻatilgan?", j: 800 },
+    { s: "1989-yil holatiga koʻra necha ming kishiga ayblov eʼlon qilingan?", j: 20 },
+    { s: "Sharof Rashidov qaysi yildan birinchi kotib boʻlgan?", j: 1959 },
+    { s: "Davlat tili toʻgʻrisidagi qonun qaysi yili qabul qilingan?", j: 1989 },
+    { s: "Davlat suvereniteti Deklaratsiyasi nechta banddan iborat?", j: 12 },
+    { s: "Deklaratsiya qaysi yili qabul qilingan?", j: 1990 },
+    { s: "GKChP avgustning nechanchi kuni tuzilgan?", j: 19 },
+    { s: "1944-yilda necha ming mesxeti turki koʻchirilgan?", j: 120 }
+  ],
+  viselitsa: [
+    { s: "Muammolarni ochiq aytish siyosati", j: "OSHKORALIK" },
+    { s: "Bitta ekinga ixtisoslashuv", j: "MONOKULTURA" },
+    { s: "Qurib borayotgan dengiz", j: "OROL" },
+    { s: "1986-yilda taqiqlangan bahor bayrami", j: "NAVROʻZ" },
+    { s: "1990-yildagi suverenitet hujjati", j: "DEKLARATSIYA" },
+    { s: "Mustaqil hokimiyat, davlat egaligi", j: "SUVERENITET" },
+    { s: "Markazdan kelgan kadrlar laqabi", j: "DESANTCHILAR" },
+    { s: "1988-yilgi xalq harakati", j: "BIRLIK" },
+    { s: "Davlat toʻntarishiga urinish", j: "PUTCH" },
+    { s: "Mustaqil Davlatlar Hamdoʻstligi", j: "MDH" },
+    { s: "Navroʻz oʻrniga joriy etilgan bayram", j: "NAVBAHOR" },
+    { s: "Jazodan ozod qilish", j: "AFV" }
+  ]
+};

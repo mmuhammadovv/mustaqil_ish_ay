@@ -1,0 +1,140 @@
+/* 5-mavzu — Demokratik va fuqarolik jamiyati, siyosiy islohotlar: qoʻshimcha oʻyinlar maʼlumoti */
+window.QOSHIMCHA = window.QOSHIMCHA || {};
+QOSHIMCHA.tarix5 = {
+  afsona: [
+    { mavzu: "Konstitutsiya tamoyillari", gaplar: [
+      { t: "Hokimiyatlar boʻlinishi tamoyili Konstitutsiyada mustahkamlangan.", s: true },
+      { t: "Inson va uning huquqlari oliy qadriyat deb eʼtirof etilgan.", s: true },
+      { t: "Hokimiyat qonun chiqaruvchi, ijro etuvchi va sud hokimiyatiga boʻlinadi.", s: true },
+      { t: "Konstitutsiyaga koʻra xalq davlat organlariga xizmat qiladi.", s: false, izoh: "Gʻoya aksincha: davlat organlari xalqqa xizmat qilishi kerak." } ] },
+    { mavzu: "Parlament tarixi", gaplar: [
+      { t: "Oliy Majlisga birinchi saylov 1994-yil 25-dekabrda boʻlgan.", s: true },
+      { t: "Birinchi Oliy Majlis 245 deputatdan iborat boʻlgan.", s: true },
+      { t: "2005-yil 28-yanvarda ikki palatali parlament ish boshlagan.", s: true },
+      { t: "Oliy Majlis doim uch palatali boʻlgan.", s: false, izoh: "Avval bir palatali, 2005-yildan ikki palatali." } ] },
+    { mavzu: "Senat", gaplar: [
+      { t: "Senat — Oliy Majlisning yuqori palatasi.", s: true },
+      { t: "2019-yilda Senat raisi etib birinchi marta ayol — Tanzila Narbayeva saylangan.", s: true },
+      { t: "2023-yildan Senat 65 aʼzodan iborat.", s: true },
+      { t: "Senat aʼzolarining hammasini Prezident tayinlaydi.", s: false, izoh: "Faqat 9 nafarini Prezident tayinlaydi, qolganlari hududlardan saylanadi." } ] },
+    { mavzu: "Saylovlar", gaplar: [
+      { t: "2024-yil 27-oktabrdagi saylov birinchi marta aralash tizimda oʻtgan.", s: true },
+      { t: "Deputatlarning yarmi majoritar, yarmi proporsional tizimda saylanadi.", s: true },
+      { t: "Partiyalar uchun saylov chegarasi — 7 foiz.", s: true },
+      { t: "Nomzodlar orasida ayollar soniga hech qanday talab yoʻq.", s: false, izoh: "Nomzodlarning kamida 40 foizi ayollar boʻlishi kerak." } ] },
+    { mavzu: "Partiyalar", gaplar: [
+      { t: "Xalq demokratik partiyasi 1991-yil 1-noyabrda tuzilgan.", s: true },
+      { t: "Ekologik partiya 2019-yil 8-yanvarda tuzilgan.", s: true },
+      { t: "OʻzLiDeP 2003-yil 14-dekabrda tuzilgan.", s: true },
+      { t: "Oʻzbekistonda faqat bitta partiya faoliyat yuritadi.", s: false, izoh: "Hozir 5 ta siyosiy partiya roʻyxatdan oʻtgan." } ] },
+    { mavzu: "Vazirlar Mahkamasi", gaplar: [
+      { t: "Vazirlar Mahkamasiga Bosh vazir rahbarlik qiladi.", s: true },
+      { t: "«Vazirlar Mahkamasi toʻgʻrisida»gi qonun ilk bor 1993-yil 6-mayda qabul qilingan.", s: true },
+      { t: "Birinchi Bosh vazir — Abduhoshim Mutalov.", s: true },
+      { t: "Vazirlar Mahkamasi qarorlarini Senat raisi imzolaydi.", s: false, izoh: "Qarorlar va farmoyishlarni Bosh vazir shaxsan imzolaydi." } ] },
+    { mavzu: "Sud islohoti", gaplar: [
+      { t: "2008-yil 1-yanvardan oʻlim jazosi bekor qilingan.", s: true },
+      { t: "Qamoqqa olishga sanksiya berish huquqi sudlarga oʻtgan.", s: true },
+      { t: "2021-yildan «Bir sud — bir instansiya» tamoyili joriy etilgan.", s: true },
+      { t: "Favqulodda sudlar tuzishga ruxsat berilgan.", s: false, izoh: "Favqulodda sudlarni tashkil etishga yoʻl qoʻyilmaydi." } ] },
+    { mavzu: "Sudyalar", gaplar: [
+      { t: "Sudya birinchi marta 5 yilga tayinlanadi.", s: true },
+      { t: "Ikkinchi marta 10 yilga tayinlanadi.", s: true },
+      { t: "Sudyalar oliy kengashi 2017-yilda tuzilgan.", s: true },
+      { t: "Sudyalar partiya koʻrsatmasiga boʻysunishi shart.", s: false, izoh: "Sudyalar mustaqil va faqat qonunga boʻysunadi." } ] },
+    { mavzu: "Huquqni muhofaza qilish", gaplar: [
+      { t: "25-oktabr — Ichki ishlar organlari xodimlari kuni.", s: true },
+      { t: "Davlat xavfsizlik xizmati 2018-yil 14-martda tuzilgan.", s: true },
+      { t: "Milliy gvardiya 2017-yil 4-avgustda tuzilgan.", s: true },
+      { t: "Prokuratura mustaqillikdan keyin Moskvaga boʻysungan.", s: false, izoh: "1992-yil 8-yanvarda u mustaqil Oʻzbekiston prokuraturasiga aylantirilgan." } ] },
+    { mavzu: "NNT va mahalla", gaplar: [
+      { t: "NNTlar toʻgʻrisidagi qonun 1999-yil 14-aprelda qabul qilingan.", s: true },
+      { t: "2008-yilda parlament huzurida NNTlarni qoʻllab-quvvatlash jamgʻarmasi tuzilgan.", s: true },
+      { t: "«Mahalla yettiligi»ga soliq inspektori ham kiradi.", s: true },
+      { t: "Mahalla — davlat hokimiyati organi.", s: false, izoh: "Mahalla — fuqarolarning oʻzini oʻzi boshqarish organi." } ] }
+  ],
+  konvertlar: [
+    { j: "Oliy Majlis", x: ["Vazirlar Mahkamasi", "Oliy sud", "Mahalla"], i: ["Birinchi saylovi 1994-yilda koʻppartiyaviylik asosida boʻlgan.", "Qonunchilik palatasi va Senatdan iborat.", "Oʻzbekiston parlamenti."] },
+    { j: "Senat", x: ["Qonunchilik palatasi", "Vazirlar Mahkamasi", "Sudyalar oliy kengashi"], i: ["2023-yildan 65 aʼzodan iborat.", "Raisi — mamlakatdagi ikkinchi siyosiy shaxs.", "Oliy Majlisning yuqori palatasi."] },
+    { j: "Qonunchilik palatasi", x: ["Senat", "Konstitutsiyaviy sud", "Prokuratura"], i: ["Qonunlarni uch oʻqishda koʻradi.", "150 deputatdan iborat.", "Oliy Majlisning quyi palatasi."] },
+    { j: "Vazirlar Mahkamasi", x: ["Oliy Majlis", "Senat", "Oliy sud"], i: ["Tarkibida taxminan 23 ta vazirlik bor.", "Unga Bosh vazir rahbarlik qiladi.", "Ijro etuvchi hokimiyatning oliy organi."] },
+    { j: "Tanzila Narbayeva", x: ["Abdulla Aripov", "Oʻtkir Sultonov", "Abduhoshim Mutalov"], i: ["2019-yil iyunda saylangan.", "Mamlakatdagi ikkinchi siyosiy shaxs.", "Senat raisi boʻlgan birinchi ayol."] },
+    { j: "Abduhoshim Mutalov", x: ["Oʻtkir Sultonov", "Abdulla Aripov", "Shavkat Mirziyoyev"], i: ["1992-yil 13-yanvardan lavozimda.", "1995-yil dekabrigacha ishlagan.", "Mustaqil Oʻzbekistonning birinchi Bosh vaziri."] },
+    { j: "Abdulla Aripov", x: ["Abduhoshim Mutalov", "Oʻtkir Sultonov", "Tanzila Narbayeva"], i: ["2023-yildan keyin ham qayta tasdiqlangan.", "2016-yil 14-dekabrdan lavozimda.", "Hozirgi Bosh vazir."] },
+    { j: "Xalq demokratik partiyasi", x: ["«Adolat»", "OʻzLiDeP", "Ekologik partiya"], i: ["Prezident saylovlarida besh marta qatnashgan.", "Kam taʼminlanganlarni himoya qiladi.", "Mustaqillik davridagi birinchi partiya (1991)."] },
+    { j: "OʻzLiDeP", x: ["«Adolat»", "«Milliy tiklanish»", "Ekologik partiya"], i: ["2003-yil 14-dekabrda tuzilgan.", "Bozor islohotlari tarafdori.", "Tadbirkor va fermerlar partiyasi."] },
+    { j: "Ekologik partiya", x: ["OʻzLiDeP", "«Adolat»", "Xalq demokratik partiyasi"], i: ["2019-yil 8-yanvarda tuzilgan.", "«Yashil iqtisodiyot» tarafdori.", "Orol muammosini hal etishni maqsad qilgan partiya."] },
+    { j: "Milliy gvardiya", x: ["Davlat xavfsizlik xizmati", "Ichki ishlar vazirligi", "Prokuratura"], i: ["U haqdagi qonun 2020-yil 18-noyabrda imzolangan.", "Qurolli Kuchlar va huquq-tartibot organlari orasidagi boʻgʻin.", "2017-yil 4-avgustda tashkil etilgan."] },
+    { j: "Davlat xavfsizlik xizmati", x: ["Milliy gvardiya", "Mudofaa vazirligi", "Prokuratura"], i: ["U haqdagi qonun 2018-yil 5-aprelda qabul qilingan.", "Avvalgi nomi — Milliy xavfsizlik xizmati.", "2018-yil 14-martda tashkil etilgan."] },
+    { j: "Mahalla yettiligi", x: ["Vazirlar Mahkamasi", "Senat", "Sudyalar oliy kengashi"], i: ["Vazifalari 2023-yil 21-dekabrdagi farmon bilan belgilangan.", "Tarkibida soliq inspektori va ijtimoiy xodim bor.", "Mahalla raisi boshchiligidagi yetti kishi."] },
+    { j: "NNT", x: ["Partiya", "Vazirlik", "Sud"], i: ["1999-yil 14-aprelda u haqda qonun qabul qilingan.", "Davlat va jamiyat oʻrtasida vositachi.", "Nodavlat notijorat tashkiloti."] }
+  ],
+  voqealar: [
+    { t: "«Jamoat birlashmalari toʻgʻrisida»gi qonun qabul qilindi", v: 1991.12, y: "1991-yil fevral" },
+    { t: "Xalq demokratik partiyasi tuzildi", v: 1991.83, y: "1991-yil 1-noyabr" },
+    { t: "Abduhoshim Mutalov Bosh vazir boʻldi", v: 1992.04, y: "1992-yil 13-yanvar" },
+    { t: "«Vazirlar Mahkamasi toʻgʻrisida»gi qonun ilk bor qabul qilindi", v: 1993.35, y: "1993-yil 6-may" },
+    { t: "Oliy Majlisga birinchi koʻppartiyaviy saylov boʻldi", v: 1994.98, y: "1994-yil 25-dekabr" },
+    { t: "«Adolat» partiyasi tuzildi", v: 1995.13, y: "1995-yil 18-fevral" },
+    { t: "Oʻtkir Sultonov Bosh vazir boʻldi", v: 1995.97, y: "1995-yil 21-dekabr" },
+    { t: "NNTlar toʻgʻrisidagi qonun qabul qilindi", v: 1999.28, y: "1999-yil 14-aprel" },
+    { t: "«Sudlar toʻgʻrisida»gi qonun qabul qilindi", v: 2000.95, y: "2000-yil 14-dekabr" },
+    { t: "Ikki palatali parlament boʻyicha referendum boʻldi", v: 2002.07, y: "2002-yil 27-yanvar" },
+    { t: "OʻzLiDeP tuzildi", v: 2003.95, y: "2003-yil 14-dekabr" },
+    { t: "Ikki palatali Oliy Majlis ish boshladi", v: 2005.07, y: "2005-yil 28-yanvar" },
+    { t: "Oʻlim jazosi bekor qilindi", v: 2008.0, y: "2008-yil 1-yanvar" },
+    { t: "Sudyalar oliy kengashi tuzildi", v: 2017.27, y: "2017-yil 10-aprel" },
+    { t: "Milliy gvardiya tashkil etildi", v: 2017.59, y: "2017-yil 4-avgust" },
+    { t: "Davlat xavfsizlik xizmati tuzildi", v: 2018.2, y: "2018-yil 14-mart" },
+    { t: "Ekologik partiya tuzildi", v: 2019.02, y: "2019-yil 8-yanvar" },
+    { t: "Qonunchilik palatasiga aralash tizimda saylov boʻldi", v: 2024.82, y: "2024-yil 27-oktabr" }
+  ],
+  sozlar: [
+    { s: "Oliy Majlis — bu mamlakat …", j: "PARLAMENTI" },
+    { s: "Parlamentning yuqori palatasi", j: "SENAT" },
+    { s: "Ikki va undan ortiq partiya faoliyati", j: "KOʻPPARTIYAVIYLIK" },
+    { s: "Fuqarolarning oʻzini oʻzi boshqarish organi", j: "MAHALLA" },
+    { s: "Parlamentdagi partiya guruhi", j: "FRAKSIYA" },
+    { s: "Okrugda koʻpchilik ovoz bilan saylash tizimi", j: "MAJORITAR" },
+    { s: "Partiya roʻyxati boʻyicha saylash tizimi", j: "PROPORSIONAL" },
+    { s: "Viloyat, tuman, shahar rahbari", j: "HOKIM" },
+    { s: "Qonunlar ijrosini nazorat qiluvchi organ", j: "PROKURATURA" },
+    { s: "Ishonchsizlik …", j: "VOTUMI" },
+    { s: "Qamoqqa olishga ruxsat", j: "SANKSIYA" },
+    { s: "2017-yilda tuzilgan qoʻriqlash tuzilmasi: Milliy …", j: "GVARDIYA" },
+    { s: "Saylov kampaniyasida ishtirokchi", j: "NOMZOD" },
+    { s: "Parlament aʼzosi", j: "DEPUTAT" },
+    { s: "Senat aʼzosi", j: "SENATOR" }
+  ],
+  taxminlar: [
+    { s: "Oliy Majlisga birinchi saylov qaysi yili boʻlgan?", j: 1994 },
+    { s: "Birinchi Oliy Majlisda nechta deputat boʻlgan?", j: 245 },
+    { s: "Oliy Majlisning ikkinchi chaqirigʻida nechta deputat boʻlgan?", j: 250 },
+    { s: "2005-yilda Qonunchilik palatasiga necha deputat saylangan?", j: 120 },
+    { s: "2023-yilgacha Senatda nechta aʼzo boʻlgan?", j: 100 },
+    { s: "Hozir Qonunchilik palatasida nechta deputat bor?", j: 150 },
+    { s: "2023-yildan Senatda nechta aʼzo bor?", j: 65 },
+    { s: "Partiyalar uchun saylov chegarasi necha foiz?", j: 7 },
+    { s: "Deputat boʻlish uchun minimal yosh?", j: 25 },
+    { s: "Nomzodlarning kamida necha foizi ayollar boʻlishi kerak?", j: 40 },
+    { s: "1995–2004-yillarda Oliy Majlis nechta qonun qabul qilgan?", j: 240 },
+    { s: "2005–2007-yillarda ikki palata nechta qonun qabul qilgan?", j: 96 },
+    { s: "Vazirlar Mahkamasida taxminan nechta vazirlik bor?", j: 23 },
+    { s: "Oʻlim jazosi qaysi yili bekor qilingan?", j: 2008 },
+    { s: "Ekologik partiya qaysi yili tuzilgan?", j: 2019 }
+  ],
+  viselitsa: [
+    { s: "Parlamentning yuqori palatasi", j: "SENAT" },
+    { s: "Oʻzini oʻzi boshqarish organi", j: "MAHALLA" },
+    { s: "Parlamentdagi partiya guruhi", j: "FRAKSIYA" },
+    { s: "Okrugda koʻpchilik ovozi bilan saylash", j: "MAJORITAR" },
+    { s: "Partiya roʻyxati boʻyicha saylash", j: "PROPORSIONAL" },
+    { s: "Viloyat yoki tuman rahbari", j: "HOKIM" },
+    { s: "Qonunlar ijrosini nazorat qiluvchi organ", j: "PROKURATURA" },
+    { s: "Qamoqqa olishga ruxsat", j: "SANKSIYA" },
+    { s: "Milliy … (2017-yilda tuzilgan)", j: "GVARDIYA" },
+    { s: "Parlament aʼzosi", j: "DEPUTAT" },
+    { s: "Senat aʼzosi", j: "SENATOR" },
+    { s: "Saylovda ishtirok etuvchi shaxs", j: "NOMZOD" }
+  ]
+};

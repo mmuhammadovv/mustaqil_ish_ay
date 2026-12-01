@@ -1,0 +1,140 @@
+/* 9-mavzu — Taʼlim sohasidagi islohotlar: qoʻshimcha oʻyinlar maʼlumoti */
+window.QOSHIMCHA = window.QOSHIMCHA || {};
+QOSHIMCHA.tarix9 = {
+  afsona: [
+    { mavzu: "1992-yilgi qonun", gaplar: [
+      { t: "«Taʼlim toʻgʻrisida»gi qonun 1992-yil 2-iyulda qabul qilingan.", s: true },
+      { t: "Konstitutsiyada har bir fuqaroning taʼlim olish huquqi mustahkamlangan.", s: true },
+      { t: "Asosiy (tayanch) maktab 4–9-sinflarni oʻz ichiga olgan.", s: true },
+      { t: "1992-yilgi qonun maktab taʼlimini bekor qilgan.", s: false, izoh: "Qonun taʼlim tizimining huquqiy asoslarini belgilagan." } ] },
+    { mavzu: "Oʻqituvchilar", gaplar: [
+      { t: "1-oktabr — Oʻqituvchi va murabbiylar kuni.", s: true },
+      { t: "Bu bayram 1997-yildan nishonlanadi.", s: true },
+      { t: "Prezident: «Oʻqituvchi jamiyatdagi eng hurmatli kasb egasi boʻlishi kerak».", s: true },
+      { t: "Oʻqituvchilar kuni 1-yanvarda nishonlanadi.", s: false, izoh: "Oʻqituvchi va murabbiylar kuni — 1-oktabr." } ] },
+    { mavzu: "Lotin yozuvi", gaplar: [
+      { t: "1996–1997-oʻquv yilidan birinchi sinflar lotin yozuvida oʻqiy boshlagan.", s: true },
+      { t: "Buning uchun yangi darsliklar yaratilgan.", s: true },
+      { t: "Lotin yozuvi alifbo boʻyicha bosqichma-bosqich joriy etilgan.", s: true },
+      { t: "Lotin yozuvi faqat universitetlarda joriy etilgan.", s: false, izoh: "Lotin yozuvi birinchi sinflardan boshlab joriy etilgan." } ] },
+    { mavzu: "Kadrlar tayyorlash dasturi", gaplar: [
+      { t: "Dastur 1997-yil 29-avgustda qabul qilingan.", s: true },
+      { t: "Dastur uch bosqichda amalga oshirilgan.", s: true },
+      { t: "Natijada «9+3» tizimi shakllangan.", s: true },
+      { t: "«9+3» tizimi barcha muammolarni toʻliq hal qilgan.", s: false, izoh: "Tizim kutilgan natijani bermagan va 2017-yilda oʻzgartirilgan." } ] },
+    { mavzu: "Fan", gaplar: [
+      { t: "Oliy attestatsiya komissiyasi 1992-yilda tashkil etilgan.", s: true },
+      { t: "1993-yilda «Fan va ilmiy faoliyat toʻgʻrisida»gi qonun qabul qilingan.", s: true },
+      { t: "2017-yilda Fan va innovatsiyalarni rivojlantirish vazirligi tuzilgan.", s: true },
+      { t: "Mustaqillik yillarida Fanlar akademiyasi yopilgan.", s: false, izoh: "Fanlar akademiyasi faoliyati takomillashtirilgan va kengaytirilgan." } ] },
+    { mavzu: "Maktabgacha taʼlim", gaplar: [
+      { t: "2017-yilda Maktabgacha taʼlim vazirligi tashkil etilgan.", s: true },
+      { t: "2016-yilda qamrov qariyb 27 foiz boʻlgan.", s: true },
+      { t: "2023-yilga kelib qamrov 70 foizdan oshgan.", s: true },
+      { t: "Maktabgacha taʼlim qamrovi yillar davomida kamaygan.", s: false, izoh: "Qamrov 27 foizdan 70 foizdan ortiqqa oshgan." } ] },
+    { mavzu: "Prezident maktablari", gaplar: [
+      { t: "Birinchi Prezident maktabi 2019-yil sentabrda Toshkentda ochilgan.", s: true },
+      { t: "Xiva, Namangan va Nukusda ham Prezident maktablari ochilgan.", s: true },
+      { t: "Taʼlim ingliz tilida, Kembrij bilan hamkorlikda olib boriladi.", s: true },
+      { t: "Prezident maktablariga imtihonsiz hamma qabul qilinadi.", s: false, izoh: "Ular iqtidorli bolalar uchun — tanlov asosida qabul qilinadi." } ] },
+    { mavzu: "Oliy taʼlim", gaplar: [
+      { t: "2016-yilgacha OTMlar soni 70 tadan oshmagan.", s: true },
+      { t: "2025-yilga kelib OTMlar soni 213 tadan oshgan.", s: true },
+      { t: "2018-yildan kredit-modul tizimi joriy etilgan.", s: true },
+      { t: "Oʻzbekistonda birorta xorijiy universitet filiali yoʻq.", s: false, izoh: "30 dan ortiq xorijiy OTM filiali faoliyat yuritadi." } ] },
+    { mavzu: "Xorijiy filiallar", gaplar: [
+      { t: "2002-yilda Vestminster universiteti filiali ochilgan.", s: true },
+      { t: "2014-yilda Inha universiteti filiali ochilgan.", s: true },
+      { t: "2019-yilda Vebster universiteti ochilgan.", s: true },
+      { t: "Turin politexnika universiteti — Yaponiya universiteti.", s: false, izoh: "Turin — Italiyadagi shahar, universitet Italiyaniki." } ] },
+    { mavzu: "Qabul tizimi", gaplar: [
+      { t: "2020-yildan abituriyentlar toʻliq onlayn roʻyxatdan oʻtadi.", s: true },
+      { t: "A+ milliy sertifikati fan boʻyicha maksimal ball beradi.", s: true },
+      { t: "2024-yilda 805 mingdan ortiq abituriyent roʻyxatdan oʻtgan.", s: true },
+      { t: "Oliy taʼlimga qabul hozir faqat ogʻzaki suhbat orqali.", s: false, izoh: "Qabul test sinovlari va milliy sertifikatlar asosida." } ] }
+  ],
+  konvertlar: [
+    { j: "Kadrlar tayyorlash milliy dasturi", x: ["Harakatlar strategiyasi", "Oliy taʼlim konsepsiyasi", "«Taʼlim-2030»"], i: ["Uch bosqichda amalga oshirilgan.", "«9+3» tizimini yaratgan.", "1997-yil 29-avgustda qabul qilingan."] },
+    { j: "«9+3»", x: ["11 yillik maktab", "Kredit-modul", "Bolonya"], i: ["2006-yilda toʻliq shakllangan.", "2017-yilda bekor qilingan.", "9 yillik maktab + 3 yillik litsey yoki kollej."] },
+    { j: "Prezident maktablari", x: ["Akademik litseylar", "Kasb-hunar kollejlari", "Bogʻchalar"], i: ["Har biriga 144 tadan oʻquvchi olingan.", "Kembrij bilan hamkorlikda ingliz tilida oʻqitiladi.", "Birinchisi 2019-yil sentabrda Toshkentda ochilgan."] },
+    { j: "Kredit-modul tizimi", x: ["«9+3»", "Lotin yozuvi", "PISA"], i: ["Bolonya tamoyillariga asoslangan.", "Akademik mobillikni oshiradi.", "2018-yildan OTMlarda joriy etilgan."] },
+    { j: "PISA", x: ["Erasmus+", "Taʼlim-2030", "OAK"], i: ["2030-yilga qadar ilgʻor 30 talikka kirish maqsadi.", "Inglizcha qisqartma.", "Oʻquvchilar bilimini baholovchi xalqaro dastur."] },
+    { j: "Vebster universiteti", x: ["Inha universiteti", "Vestminster universiteti", "MGIMO"], i: ["2019-yil noyabrda ochilgan.", "Rasmiy ochilish marosimi Toshkentda boʻlgan.", "Oʻzbekistondagi birinchi Amerika universiteti."] },
+    { j: "Inha universiteti", x: ["Vebster universiteti", "Turin politexnika universiteti", "Vestminster universiteti"], i: ["2014-yilda filiali ochilgan.", "Axborot texnologiyalariga ixtisoslashgan.", "Janubiy Koreya universiteti."] },
+    { j: "Vestminster universiteti", x: ["Inha universiteti", "Vebster universiteti", "Turin politexnika universiteti"], i: ["2002-yilda filiali ochilgan.", "Xalqaro universitet.", "Britaniya universiteti."] },
+    { j: "Oliy attestatsiya komissiyasi", x: ["Davlat test markazi", "Fanlar akademiyasi", "Innovatsion rivojlanish agentligi"], i: ["1992-yil Prezident farmoni bilan tuzilgan.", "Ilmiy darajalar beradi.", "Qisqa nomi — OAK."] },
+    { j: "1-oktabr", x: ["1-sentabr", "21-mart", "30-iyul"], i: ["1997-yildan davlat bayrami.", "Qonun 1996-yil 27-dekabrda imzolangan.", "Oʻqituvchi va murabbiylar kuni."] },
+    { j: "Lotin yozuvi", x: ["Kirill yozuvi", "Arab yozuvi", "Kredit-modul"], i: ["Yangi darsliklar yaratilgan.", "1996–1997-oʻquv yilidan birinchi sinflarda.", "Oʻzbek alifbosining hozirgi asosi."] },
+    { j: "«Ilk qadam»", x: ["«Erasmus+»", "«Taʼlim-2030»", "«Barkamol avlod»"], i: ["Maktabgacha taʼlim bilan bogʻliq.", "Maktabga tayyorlashni koʻzlaydi.", "Bolalarning erta rivojlanishi dasturi."] },
+    { j: "Milliy sertifikat", x: ["Diplom", "Attestat", "Pasport"], i: ["Tizim 2020-yil 1-dekabrdan kuchga kirgan.", "Darajalari: A+, A, B+, B, C+, C.", "A+ fan boʻyicha maksimal ball beradi."] },
+    { j: "Kembrij universiteti", x: ["Garvard universiteti", "Sorbonna", "Inha universiteti"], i: ["Prezident maktablari dasturini birga ishlab chiqqan.", "Britaniyadagi qadimiy universitet.", "Kembrij shahridagi universitet."] }
+  ],
+  voqealar: [
+    { t: "Oliy oʻquv yurtlariga qabulni takomillashtirish farmoni chiqdi", v: 1992.19, y: "1992-yil 11-mart" },
+    { t: "«Taʼlim toʻgʻrisida»gi qonun qabul qilindi", v: 1992.5, y: "1992-yil 2-iyul" },
+    { t: "«Fan va ilmiy faoliyat toʻgʻrisida»gi qonun qabul qilindi", v: 1993.5, y: "1993-yil" },
+    { t: "Oʻzbekiston YuNESKOga aʼzo boʻldi", v: 1993.78, y: "1993-yil oktabr" },
+    { t: "Birinchi sinflarda lotin yozuvida oʻqitish boshlandi", v: 1996.67, y: "1996-yil sentabr" },
+    { t: "Kadrlar tayyorlash milliy dasturi qabul qilindi", v: 1997.66, y: "1997-yil 29-avgust" },
+    { t: "Vestminster universiteti filiali ochildi", v: 2002.5, y: "2002-yil" },
+    { t: "12 yillik «9+3» tizimi toʻliq shakllandi", v: 2006.4, y: "2006-yil" },
+    { t: "Moskva davlat universiteti filiali ochildi", v: 2006.7, y: "2006-yil" },
+    { t: "Turin politexnika universiteti filiali ochildi", v: 2009.5, y: "2009-yil" },
+    { t: "Inha universiteti filiali ochildi", v: 2014.5, y: "2014-yil" },
+    { t: "Prezident olimlar bilan ilk bor uchrashdi", v: 2016.99, y: "2016-yil 30-dekabr" },
+    { t: "11 yillik umumiy oʻrta taʼlim tiklandi", v: 2017.5, y: "2017-yil" },
+    { t: "Kredit-modul tizimi joriy etila boshlandi", v: 2018.6, y: "2018-yil" },
+    { t: "Birinchi Prezident maktabi ochildi", v: 2019.68, y: "2019-yil sentabr" },
+    { t: "Oliy taʼlimni 2030-yilgacha rivojlantirish konsepsiyasi tasdiqlandi", v: 2019.77, y: "2019-yil 8-oktabr" },
+    { t: "Yangi «Taʼlim toʻgʻrisida»gi qonun qabul qilindi", v: 2020.73, y: "2020-yil 23-sentabr" },
+    { t: "Milliy sertifikat tizimi kuchga kirdi", v: 2020.92, y: "2020-yil 1-dekabr" }
+  ],
+  sozlar: [
+    { s: "Oʻqituvchining eng hurmatli unvoni: … va murabbiy", j: "OʻQITUVCHI" },
+    { s: "Oʻqish natijasida egallanadigan narsa", j: "BILIM" },
+    { s: "OTMga kirmoqchi boʻlgan yosh", j: "ABITURIYENT" },
+    { s: "Oliy oʻquv yurti talabasi uchun pul yordami", j: "GRANT" },
+    { s: "Oʻquvchi bilimini tasdiqlovchi hujjat", j: "SERTIFIKAT" },
+    { s: "Ilmiy darajalarni beruvchi organ qisqartmasi", j: "OAK" },
+    { s: "Bitiruvchi oladigan oliy taʼlim hujjati", j: "DIPLOM" },
+    { s: "Bogʻcha yoshidagi taʼlim: … taʼlim", j: "MAKTABGACHA" },
+    { s: "Universitetning boshqa shahardagi boʻlimi", j: "FILIAL" },
+    { s: "Universitetning mustaqilligi", j: "AVTONOMIYA" },
+    { s: "Xalqaro oʻquvchilar bilimini baholash dasturi", j: "PISA" },
+    { s: "OTMlarda joriy etilgan tizim: kredit-…", j: "MODUL" },
+    { s: "9+3 dagi uch yillik oʻquv yurti", j: "KOLLEJ" },
+    { s: "Ilmiy-tadqiqot va innovatsiya maskani", j: "TEXNOPARK" },
+    { s: "Prezident maktablari hamkori: … universiteti", j: "KEMBRIJ" }
+  ],
+  taxminlar: [
+    { s: "Birinchi «Taʼlim toʻgʻrisida»gi qonun qaysi yili qabul qilingan?", j: 1992 },
+    { s: "Kadrlar tayyorlash milliy dasturi qaysi yili qabul qilingan?", j: 1997 },
+    { s: "«9+3» tizimi toʻliq shakllangan yil?", j: 2006 },
+    { s: "2016-yilgacha OTMlar soni nechtadan oshmagan?", j: 70 },
+    { s: "2025-yilga kelib OTMlar soni nechtadan oshgan?", j: 213 },
+    { s: "Har bir Prezident maktabiga nechta oʻquvchi qabul qilingan?", j: 144 },
+    { s: "2021-yilda umumtaʼlim maktablari soni nechta boʻlgan?", j: 10008 },
+    { s: "2016-yilda maktabgacha qamrov necha foiz boʻlgan?", j: 27 },
+    { s: "2016-yilda oliy taʼlim qamrovi necha foiz boʻlgan?", j: 9 },
+    { s: "2030-yilgacha kamida nechta OTM top-1000 ga kirishi kerak?", j: 10 },
+    { s: "Xorijiy filiallar soni 2030-yilgacha nechtaga yetkazilishi rejalashtirilgan?", j: 50 },
+    { s: "Pandemiyada necha million oʻquvchi onlayn oʻqitildi?", j: 6 },
+    { s: "2024-yilda necha ming abituriyent roʻyxatdan oʻtgan?", j: 805 },
+    { s: "Professional maktab va kollejlar nechtadan ortiq tashkil etilgan?", j: 300 },
+    { s: "PISA boʻyicha Oʻzbekiston nechta ilgʻor davlat qatoriga kirishi maqsad qilingan?", j: 30 }
+  ],
+  viselitsa: [
+    { s: "Oʻqish natijasida egallanadigan narsa", j: "BILIM" },
+    { s: "OTMga kirmoqchi boʻlgan yosh", j: "ABITURIYENT" },
+    { s: "Talabaga beriladigan pul yordami", j: "GRANT" },
+    { s: "Bilimni tasdiqlovchi hujjat", j: "SERTIFIKAT" },
+    { s: "Oliy taʼlim hujjati", j: "DIPLOM" },
+    { s: "Universitetning boshqa joydagi boʻlimi", j: "FILIAL" },
+    { s: "Universitet mustaqilligi", j: "AVTONOMIYA" },
+    { s: "Xalqaro baholash dasturi", j: "PISA" },
+    { s: "Uch yillik oʻquv yurti", j: "KOLLEJ" },
+    { s: "Innovatsiya maskani", j: "TEXNOPARK" },
+    { s: "Prezident maktablari hamkori", j: "KEMBRIJ" },
+    { s: "Bogʻcha davri taʼlimi", j: "MAKTABGACHA" }
+  ]
+};

@@ -1,0 +1,140 @@
+/* 6-mavzu — Iqtisodiy islohotlar va bozor munosabatlari: qoʻshimcha oʻyinlar maʼlumoti */
+window.QOSHIMCHA = window.QOSHIMCHA || {};
+QOSHIMCHA.tarix6 = {
+  afsona: [
+    { mavzu: "Mustaqillik boshida", gaplar: [
+      { t: "Korxonalarning 70 foizdan ortigʻi boshqa respublikalarga xomashyo yetkazgan.", s: true },
+      { t: "Aholining 60 foizdan ortigʻi qishloqda yashagan.", s: true },
+      { t: "Oʻzbekiston iqtisodiyoti sovet markazlashgan tizimining qismi edi.", s: true },
+      { t: "Mustaqillik boshida Oʻzbekiston tayyor mahsulotni oʻzi toʻliq ishlab chiqargan.", s: false, izoh: "Respublika asosan xomashyo yetkazib beruvchi edi." } ] },
+    { mavzu: "Xususiylashtirish", gaplar: [
+      { t: "Xususiylashtirish qonuni 1991-yil 18-noyabrda qabul qilingan.", s: true },
+      { t: "1992-yil fevralda xususiylashtirish davlat qoʻmitasi tuzilgan.", s: true },
+      { t: "2000-yilga kelib 55 mingdan ortiq kichik korxona faoliyat yuritgan.", s: true },
+      { t: "Oʻzbekistonda xususiylashtirish cheklari asosiy usul boʻlgan.", s: false, izoh: "Cheklardan voz kechilib, mulkni sotish yoʻli tanlangan." } ] },
+    { mavzu: "Besh tamoyil", gaplar: [
+      { t: "Birinchi tamoyil — iqtisodiyotning mafkuradan xoli boʻlishi.", s: true },
+      { t: "Ikkinchi tamoyil — davlat bosh islohotchi.", s: true },
+      { t: "Toʻrtinchi tamoyil — kuchli ijtimoiy siyosat.", s: true },
+      { t: "Beshinchi tamoyil — bozorga birdaniga, bir kunda oʻtish.", s: false, izoh: "Beshinchi tamoyil — bozor iqtisodiyotiga bosqichma-bosqich oʻtish." } ] },
+    { mavzu: "Soʻm-kupon", gaplar: [
+      { t: "Soʻm-kupon 1993-yil 15-noyabrda chiqarilgan.", s: true },
+      { t: "1 soʻm-kupon 10 sovet rubliga tenglashtirilgan.", s: true },
+      { t: "U rubl zonasidan chiqishga yordam bergan.", s: true },
+      { t: "Soʻm-kupon hozir ham asosiy pul birligi.", s: false, izoh: "1994-yil 1-iyuldan uning oʻrniga soʻm kiritilgan." } ] },
+    { mavzu: "Soʻm", gaplar: [
+      { t: "Soʻm 1994-yil 1-iyuldan muomalaga kiritilgan.", s: true },
+      { t: "1 soʻm 1000 soʻm-kuponga almashtirilgan.", s: true },
+      { t: "1 soʻm 100 tiyinga teng.", s: true },
+      { t: "10 000 soʻmlik banknota 1994-yilda chiqqan.", s: false, izoh: "10 000 va 50 000 soʻmlik banknotalar 2017-yilda chiqqan." } ] },
+    { mavzu: "Valyuta erkinligi", gaplar: [
+      { t: "Valyuta siyosatini liberallashtirish farmoni 2017-yil 2-sentabrda qabul qilingan.", s: true },
+      { t: "Bu islohot Shavkat Mirziyoyev davrida boʻlgan.", s: true },
+      { t: "2017-yilda valyuta bozori erkinlashtirilgan.", s: true },
+      { t: "2017-yilda soʻm bekor qilinib, rubl qaytarilgan.", s: false, izoh: "Soʻm saqlanib qolgan; faqat valyuta almashinuvi erkinlashtirilgan." } ] },
+    { mavzu: "Asaka zavodi", gaplar: [
+      { t: "Zavod Andijon viloyatining Asaka shahrida qurilgan.", s: true },
+      { t: "Dastlab «Damas», «Tico» va «Nexia» ishlab chiqarilgan.", s: true },
+      { t: "Zavod 1996-yil 19-iyulda tantanali ochilgan.", s: true },
+      { t: "Asaka zavodi Yaponiyaning «Toyota» kompaniyasi bilan qurilgan.", s: false, izoh: "U Janubiy Koreyaning «Daewoo» kompaniyasi bilan qurilgan." } ] },
+    { mavzu: "Sanoat", gaplar: [
+      { t: "Buxoro neftni qayta ishlash zavodi 1997-yilda ishga tushgan.", s: true },
+      { t: "Dehqonobod kaliyli oʻgʻitlar zavodi 2006-yilda qurilgan.", s: true },
+      { t: "Qoʻngʻirot soda zavodi Qoraqalpogʻistonda joylashgan.", s: true },
+      { t: "Oʻzbekistonda neft umuman topilmagan.", s: false, izoh: "Neft qazib olish 1885-yilda boshlangan deb hisoblanadi." } ] },
+    { mavzu: "Qishloq xoʻjaligi", gaplar: [
+      { t: "1993-yilda qishloq xoʻjaligida nodavlat sektor ulushi 98 foizga yetgan.", s: true },
+      { t: "1998-yildan Isroilning tomchilatib sugʻorish texnologiyasiga eʼtibor qaratilgan.", s: true },
+      { t: "2020-yildan paxta va gʻallada davlat monopoliyasini tugatish boshlangan.", s: true },
+      { t: "Qishloq xoʻjaligi xodimlari kuni 1-yanvarda nishonlanadi.", s: false, izoh: "U dekabrning ikkinchi shanbasida nishonlanadi." } ] },
+    { mavzu: "Transport", gaplar: [
+      { t: "«Afrosiyob» — Markaziy Osiyodagi birinchi tezyurar poyezd.", s: true },
+      { t: "U Ispaniyaning «Talgo» texnologiyasi asosida yaratilgan.", s: true },
+      { t: "2016-yilda tezyurar yoʻl Buxorogacha uzaytirilgan.", s: true },
+      { t: "«Afrosiyob» Toshkent–Moskva yoʻnalishida qatnaydi.", s: false, izoh: "U Toshkent–Samarqand (keyinroq Buxorogacha) yoʻnalishida qatnaydi." } ] }
+  ],
+  konvertlar: [
+    { j: "Soʻm", x: ["Rubl", "Soʻm-kupon", "Tiyin"], i: ["1 tasi 1000 soʻm-kuponga almashtirilgan.", "1994-yil 1-iyuldan muomalada.", "Oʻzbekistonning milliy valyutasi."] },
+    { j: "Soʻm-kupon", x: ["Soʻm", "Rubl", "Tiyin"], i: ["1 tasi 10 sovet rubliga teng boʻlgan.", "Vaqtinchalik pul belgisi.", "1993-yil 15-noyabrda chiqarilgan."] },
+    { j: "Tiyin", x: ["Soʻm", "Soʻm-kupon", "Rubl"], i: ["1994-yilda soʻm bilan birga kiritilgan.", "Mayda pul birligi.", "100 tasi 1 soʻmga teng."] },
+    { j: "Xususiylashtirish", x: ["Milliylashtirish", "Kollektivlashtirish", "Inflyatsiya"], i: ["U haqdagi qonun 1991-yil 18-noyabrda qabul qilingan.", "Mulkdorlar sinfini shakllantiradi.", "Davlat mulkini xususiy egalarga sotish."] },
+    { j: "«Daewoo»", x: ["«General Motors»", "«Toyota»", "«MAN»"], i: ["Hamkorlik 1992-yil avgustda boshlangan.", "Ulushlar 50/50 boʻlgan.", "Asaka zavodini qurgan Janubiy Koreya kompaniyasi."] },
+    { j: "«General Motors»", x: ["«Daewoo»", "«MAN»", "«Talgo»"], i: ["Uning brendi — «Chevrolet».", "2007-yilda qoʻshma korxona tuzilgan.", "Asakadagi zavodning AQShlik hamkori."] },
+    { j: "Asaka", x: ["Samarqand", "Navoiy", "Angren"], i: ["1996-yil 19-iyulda zavod ochilgan.", "Andijon viloyatidagi shahar.", "«Nexia» va «Damas» shu yerda ishlab chiqarilgan."] },
+    { j: "«SamKochAvto»", x: ["«UzDEUAvto»", "«GM Uzbekistan»", "«MAN Avto-Uzbekistan»"], i: ["1999-yilda foydalanishga topshirilgan.", "2000-yilda 483 ta avtobus chiqargan.", "Samarqanddagi avtobus va yuk mashinalari zavodi."] },
+    { j: "«Afrosiyob»", x: ["«Sharq»", "«Nasaf»", "«Registon»"], i: ["Ispaniyaning «Talgo» texnologiyasi.", "2011-yildan qatnaydi.", "Markaziy Osiyodagi birinchi tezyurar poyezd."] },
+    { j: "IT-Park", x: ["Fond birjasi", "Navoiy erkin zonasi", "Asaka zavodi"], i: ["2019-yilda tashkil etilgan.", "Dasturchilar va IT-startaplar markazi.", "Raqamli iqtisodiyot uchun texnopark."] },
+    { j: "JST", x: ["BMT", "MDH", "YuNESKO"], i: ["Oʻzbekiston 1994-yilda aʼzolik uchun ariza bergan.", "2020-yilda ishchi guruh yigʻilishi 15 yildan keyin tiklangan.", "Jahon savdo tashkiloti."] },
+    { j: "Navoiy", x: ["Angren", "Asaka", "Qoʻngʻirot"], i: ["Kon-metallurgiya kombinati bor.", "2008-yilda erkin industrial-iqtisodiy zona tuzilgan.", "Shahar nomi buyuk shoirdan olingan."] },
+    { j: "Tomchilatib sugʻorish", x: ["Kanal qazish", "Yomgʻirlatish", "Sel suvi"], i: ["1998-yildan paxtachilikda qoʻllanila boshlagan.", "Isroil texnologiyasi.", "Suvni tejab, ildizga tomchilab yetkazish."] },
+    { j: "Qandim", x: ["Asaka", "Dehqonobod", "Qoʻngʻirot"], i: ["«LUKOIL» bilan loyiha.", "2018-yil 19-aprelda ochilgan.", "Buxorodagi gazni qayta ishlash majmuasi."] }
+  ],
+  voqealar: [
+    { t: "Oʻzbekistonda neft qazib olish boshlandi", v: 1885, y: "1885-yil" },
+    { t: "Xususiylashtirish toʻgʻrisidagi qonun qabul qilindi", v: 1991.88, y: "1991-yil 18-noyabr" },
+    { t: "Xususiylashtirish davlat qoʻmitasi tuzildi", v: 1992.12, y: "1992-yil fevral" },
+    { t: "«Daewoo» bilan kelishuv imzolandi", v: 1992.6, y: "1992-yil avgust" },
+    { t: "Soʻm-kupon muomalaga chiqdi", v: 1993.87, y: "1993-yil 15-noyabr" },
+    { t: "Milliy valyuta — soʻm kiritildi", v: 1994.5, y: "1994-yil 1-iyul" },
+    { t: "Oʻzbekiston JSTga aʼzolik uchun ariza berdi", v: 1994.7, y: "1994-yil" },
+    { t: "Asaka avtomobil zavodi ochildi", v: 1996.55, y: "1996-yil 19-iyul" },
+    { t: "Buxoro neftni qayta ishlash zavodi ishga tushdi", v: 1997.5, y: "1997-yil" },
+    { t: "Tomchilatib sugʻorishga eʼtibor qaratildi", v: 1998.5, y: "1998-yil" },
+    { t: "«SamKochAvto» zavodi ishga tushdi", v: 1999.5, y: "1999-yil" },
+    { t: "«GM Uzbekistan» qoʻshma korxonasi tuzildi", v: 2007.5, y: "2007-yil" },
+    { t: "«Navoiy» erkin industrial-iqtisodiy zonasi tuzildi", v: 2008.5, y: "2008-yil" },
+    { t: "«Afrosiyob» tezyurar poyezdi qatnay boshladi", v: 2011.6, y: "2011-yil" },
+    { t: "Valyuta siyosati liberallashtirildi", v: 2017.67, y: "2017-yil 2-sentabr" },
+    { t: "Qandim gazni qayta ishlash majmuasi ochildi", v: 2018.3, y: "2018-yil 19-aprel" },
+    { t: "IT-Park tashkil etildi", v: 2019.5, y: "2019-yil" },
+    { t: "Qishloq xoʻjaligini rivojlantirish 2020–2030 strategiyasi tasdiqlandi", v: 2019.81, y: "2019-yil 23-oktabr" }
+  ],
+  sozlar: [
+    { s: "Oʻzbekistonning milliy valyutasi", j: "SOʻM" },
+    { s: "Soʻmning yuzdan bir qismi", j: "TIYIN" },
+    { s: "Davlat mulkini xususiy egalarga sotish", j: "XUSUSIYLASHTIRISH" },
+    { s: "Pulning qadrsizlanishi, narxlarning oʻsishi", j: "INFLYATSIYA" },
+    { s: "Qimmatli qogʻozlar savdosi joyi", j: "BIRJA" },
+    { s: "Yetishtirishdan qayta ishlashgacha zanjir", j: "KLASTER" },
+    { s: "Asaka zavodi joylashgan viloyat", j: "ANDIJON" },
+    { s: "Markaziy Osiyodagi birinchi tezyurar poyezd", j: "AFROSIYOB" },
+    { s: "Mustaqil xoʻjalik yurituvchi qishloq tadbirkori", j: "FERMER" },
+    { s: "Bozordagi kurash, musobaqa", j: "RAQOBAT" },
+    { s: "Mamlakatdan chet elga mahsulot sotish", j: "EKSPORT" },
+    { s: "Chet eldan mahsulot olib kelish", j: "IMPORT" },
+    { s: "Kapital qoʻyish, sarmoya", j: "INVESTITSIYA" },
+    { s: "Asakada ishlab chiqarilgan birinchi avtomobillardan biri", j: "NEXIA" },
+    { s: "Aksiyadorlik jamiyatining ulush qogʻozi", j: "AKSIYA" }
+  ],
+  taxminlar: [
+    { s: "Soʻm-kupon qaysi yili chiqarilgan?", j: 1993 },
+    { s: "Soʻm qaysi yili muomalaga kiritilgan?", j: 1994 },
+    { s: "1 soʻm necha soʻm-kuponga almashtirilgan?", j: 1000 },
+    { s: "1 soʻm necha tiyinga teng?", j: 100 },
+    { s: "Asaka zavodi qaysi yili ochilgan?", j: 1996 },
+    { s: "Koreyaga necha nafarga yaqin yosh tajriba uchun yuborilgan?", j: 1000 },
+    { s: "2000-yilda «SamKochAvto» nechta avtobus ishlab chiqargan?", j: 483 },
+    { s: "2000-yilga kelib necha ming kichik korxona faoliyat yuritgan?", j: 55 },
+    { s: "Neft qazib olish qaysi yili boshlangan?", j: 1885 },
+    { s: "1993-yilda qishloq xoʻjaligida nodavlat sektor ulushi necha foiz?", j: 98 },
+    { s: "1992–1995-yillarda nechta sovxoz boshqa mulk shakliga aylantirilgan?", j: 1137 },
+    { s: "«Afrosiyob» poyezdi qaysi yili qatnay boshlagan?", j: 2011 },
+    { s: "Valyuta liberallashtirilgan yil?", j: 2017 },
+    { s: "Islohotlarning nechta tamoyili bor?", j: 5 },
+    { s: "2022-yilda YaIMning necha foizi qishloq xoʻjaligiga toʻgʻri kelgan (butun qismi)?", j: 25 }
+  ],
+  viselitsa: [
+    { s: "Milliy valyuta", j: "SOʻM" },
+    { s: "Soʻmning yuzdan biri", j: "TIYIN" },
+    { s: "Pulning qadrsizlanishi", j: "INFLYATSIYA" },
+    { s: "Qimmatli qogʻozlar savdosi joyi", j: "BIRJA" },
+    { s: "Qayta ishlash zanjiri", j: "KLASTER" },
+    { s: "Asaka joylashgan viloyat", j: "ANDIJON" },
+    { s: "Tezyurar poyezd", j: "AFROSIYOB" },
+    { s: "Qishloq tadbirkori", j: "FERMER" },
+    { s: "Bozordagi musobaqa", j: "RAQOBAT" },
+    { s: "Chet elga mahsulot sotish", j: "EKSPORT" },
+    { s: "Sarmoya", j: "INVESTITSIYA" },
+    { s: "Ulush qogʻozi", j: "AKSIYA" }
+  ]
+};

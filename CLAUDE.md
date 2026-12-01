@@ -13,8 +13,9 @@ Bu fayl Claude Code uchun. Terminalda `claude` ishga tushirilganda u avtomatik o
 
 ## Mavzular (tarix)
 
-- Tarix fani mavzularga boʻlingan, har mavzuning oʻz savollari bor. Roʻyxat: `core.js` → `MAVZULAR` va `boot.js` → `MV` (ikkalasini birga oʻzgartiring).
+- Tarix fani mavzularga boʻlingan, har mavzuning oʻz savollari bor. Roʻyxat (bmt, 1, 3–12): `core.js` → `MAVZULAR` va `boot.js` → `MV` (ikkalasini birga oʻzgartiring).
   - `bmt` — “BMTga aʼzo boʻlish va jahon hamjamiyatidagi oʻrni”: `savollar/tarix.js`, `tarix-qoshimcha.js` (kalit `tarix`).
+  - `1`, `3`–`9` — foydalanuvchi bergan maʼruzalar (mavzular.zip): `tarix1.js` … `tarix9.js` + `-qoshimcha.js`. **1-mavzu = 1-seminar slaydlari** (pptx) va “2-mavzu” maʼruzasi — ikkalasi bir xil mavzu, shuning uchun bitta `1` qilingan (2-mavzu alohida YOʻQ). 3 — mustaqillik arafasi, 4 — mustaqillik va Konstitutsiya, 5 — siyosiy islohotlar, 6 — iqtisodiy islohotlar, 7 — ijtimoiy soha, 8 — maʼnaviyat va madaniyat, 9 — taʼlim.
   - `10` — “10-mavzu. Oʻzbekiston va jahon hamjamiyati” (foydalanuvchi bergan maʼruza, 5 ta reja boʻyicha — bu BITTA mavzu): `savollar/tarix10.js`, `tarix10-qoshimcha.js` (kalit `tarix10`). `ipakYoli` asosiy mavzudan olinadi.
   - `11` — “11-mavzu. Oʻzgarishlarning xalqaro reytinglar va indekslarda aks etishi”: `tarix11.js`, `tarix11-qoshimcha.js`.
   - `12` — “12-mavzu. Yangi Oʻzbekistonda amalga oshirilgan islohotlar”: `tarix12.js`, `tarix12-qoshimcha.js`.

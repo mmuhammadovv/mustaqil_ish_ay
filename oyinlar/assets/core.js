@@ -13,7 +13,7 @@
   const html = document.documentElement;
   const fan = html.dataset.fan || "akademik";
   // Mavzular: har bir mavzuning oʻz savollar bazasi bor (FANLAR[kalit], QOSHIMCHA[kalit])
-  const MAVZULAR = { tarix: [{ k: "bmt", key: "tarix", q: "BMTga aʼzolik" }, { k: "10", key: "tarix10", q: "10-mavzu" }, { k: "11", key: "tarix11", q: "11-mavzu" }, { k: "12", key: "tarix12", q: "12-mavzu" }] };
+  const MAVZULAR = { tarix: [{ k: "bmt", key: "tarix", q: "BMTga aʼzolik" }, { k: "1", key: "tarix1", q: "1-mavzu" }, { k: "3", key: "tarix3", q: "3-mavzu" }, { k: "4", key: "tarix4", q: "4-mavzu" }, { k: "5", key: "tarix5", q: "5-mavzu" }, { k: "6", key: "tarix6", q: "6-mavzu" }, { k: "7", key: "tarix7", q: "7-mavzu" }, { k: "8", key: "tarix8", q: "8-mavzu" }, { k: "9", key: "tarix9", q: "9-mavzu" }, { k: "10", key: "tarix10", q: "10-mavzu" }, { k: "11", key: "tarix11", q: "11-mavzu" }, { k: "12", key: "tarix12", q: "12-mavzu" }] };
   const topics = (MAVZULAR[fan] || [{ k: "", key: fan }]).map(x => Object.assign({ data: (window.FANLAR || {})[x.key] }, x));
   const topic = topics.find(x => x.k === html.dataset.mavzu) || topics[0];
   const mavzu = topic.k, dkey = topic.key;

@@ -1,0 +1,140 @@
+/* 8-mavzu — Maʼnaviy va madaniy taraqqiyot: qoʻshimcha oʻyinlar maʼlumoti */
+window.QOSHIMCHA = window.QOSHIMCHA || {};
+QOSHIMCHA.tarix8 = {
+  afsona: [
+    { mavzu: "Navroʻz", gaplar: [
+      { t: "Sovet davrida Navroʻz taqiqlangan edi.", s: true },
+      { t: "1991-yildan Navroʻz 21-martda umumxalq bayrami sifatida nishonlanadi.", s: true },
+      { t: "Navroʻzda hasharlar uyushtirilib, daraxtlar ekiladi.", s: true },
+      { t: "Navroʻz kuzda nishonlanadigan hosil bayrami.", s: false, izoh: "Navroʻz — 21-martdagi bahor bayrami." } ] },
+    { mavzu: "Diniy qadriyatlar", gaplar: [
+      { t: "1992-yildan Ramazon va Qurbon hayiti dam olish kuni.", s: true },
+      { t: "Qurʼon 1992-yilda Alouddin Mansur tomonidan oʻzbekchaga tarjima qilingan.", s: true },
+      { t: "Sovet davrida 89 ta masjid boʻlgan.", s: true },
+      { t: "2021-yilga kelib masjidlar soni 10 taga kamaygan.", s: false, izoh: "2021-yilga kelib 2090 ta masjid roʻyxatdan oʻtgan." } ] },
+    { mavzu: "Navoiy va Ulugʻbek", gaplar: [
+      { t: "1991-yilda Navoiy tavalludining 550 yilligi nishonlangan.", s: true },
+      { t: "Alisher Navoiy nomidagi davlat mukofoti taʼsis etilgan.", s: true },
+      { t: "Ulugʻbekning 600 yilligi YuNESKOda ham nishonlangan.", s: true },
+      { t: "1994-yil Alisher Navoiy yili deb eʼlon qilingan.", s: false, izoh: "1994-yil Mirzo Ulugʻbek yili deb eʼlon qilingan." } ] },
+    { mavzu: "Amir Temur", gaplar: [
+      { t: "1996-yil Amir Temur yili deb eʼlon qilingan.", s: true },
+      { t: "1993-yilda Toshkentda Amir Temur haykali oʻrnatilgan.", s: true },
+      { t: "Toshkentda Temuriylar tarixi davlat muzeyi ochilgan.", s: true },
+      { t: "1996-yilda Amir Temurning 2500 yilligi nishonlangan.", s: false, izoh: "1996-yilda Amir Temur tavalludining 660 yilligi nishonlangan." } ] },
+    { mavzu: "Shaharlar yubileylari", gaplar: [
+      { t: "1997-yilda Buxoro va Xivaning 2500 yilligi nishonlangan.", s: true },
+      { t: "2002-yilda Termizning 2500 yilligi nishonlangan.", s: true },
+      { t: "2009-yilda Toshkentning 2200 yilligi nishonlangan.", s: true },
+      { t: "Samarqandning 100 yilligi 2007-yilda nishonlangan.", s: false, izoh: "2007-yilda Samarqandning 2750 yilligi nishonlangan." } ] },
+    { mavzu: "Xotira kunlari", gaplar: [
+      { t: "9-may — 1999-yildan Xotira va qadrlash kuni.", s: true },
+      { t: "31-avgust — 2001-yildan Qatagʻon qurbonlarini yod etish kuni.", s: true },
+      { t: "2-sentabr — Birinchi Prezident xotirasi kuni.", s: true },
+      { t: "Xotira va qadrlash kuni 31-dekabrda nishonlanadi.", s: false, izoh: "Xotira va qadrlash kuni — 9-may." } ] },
+    { mavzu: "Islom sivilizatsiyasi", gaplar: [
+      { t: "2007-yilda Toshkent Islom madaniyati poytaxti deb eʼlon qilingan.", s: true },
+      { t: "Buni ISESCO tashkiloti eʼlon qilgan.", s: true },
+      { t: "Samarqandda Imom Buxoriy xalqaro markazi tashkil etilgan.", s: true },
+      { t: "Islom sivilizatsiyasi markazi Parijda qurilgan.", s: false, izoh: "Markaz Toshkentda tashkil etilmoqda." } ] },
+    { mavzu: "Millatlararo totuvlik", gaplar: [
+      { t: "30-iyul — Xalqlar doʻstligi kuni.", s: true },
+      { t: "2017-yilda Millatlararo munosabatlar qoʻmitasi tuzilgan.", s: true },
+      { t: "2021-yilda «Vatandoshlar» jamoat fondi tuzilgan.", s: true },
+      { t: "Oʻzbekistonda faqat bitta millat vakillari yashaydi.", s: false, izoh: "Oʻzbekiston — koʻp millatli davlat, bu yerda turli millatlar totuv yashaydi." } ] },
+    { mavzu: "YuNESKO merosi", gaplar: [
+      { t: "«Shashmaqom» 2008-yilda roʻyxatga kiritilgan.", s: true },
+      { t: "«Askiya» 2014-yilda roʻyxatga kiritilgan.", s: true },
+      { t: "«Lazgi» 2019-yilda roʻyxatga kiritilgan.", s: true },
+      { t: "Palov madaniyati YuNESKO roʻyxatiga kiritilmagan.", s: false, izoh: "«Palov madaniyati va anʼanalari» 2016-yilda roʻyxatga kiritilgan." } ] },
+    { mavzu: "Madaniyat maskanlari", gaplar: [
+      { t: "«Turkiston» saroyi 1993-yilda faoliyat boshlagan.", s: true },
+      { t: "«Oʻzbekiston» xalqaro anjumanlar saroyi 2009-yilda ochilgan.", s: true },
+      { t: "2001-yilda Oʻzbek davlat drama teatriga Milliy teatr maqomi berilgan.", s: true },
+      { t: "Muzeylar soni mustaqillik yillarida 10 marta kamaygan.", s: false, izoh: "73 tadan 450 taga koʻpaygan." } ] }
+  ],
+  konvertlar: [
+    { j: "Navroʻz", x: ["Ramazon hayiti", "Mustaqillik kuni", "Qurbon hayiti"], i: ["2009-yilda YuNESKO roʻyxatiga kirgan.", "Sovet davrida taqiqlangan edi.", "21-martda nishonlanadigan bahor bayrami."] },
+    { j: "Alisher Navoiy", x: ["Mirzo Ulugʻbek", "Amir Temur", "Abdulla Qodiriy"], i: ["Milliy kutubxona uning nomida.", "1991-yilda 550 yilligi nishonlangan.", "«Xamsa» muallifi, buyuk shoir."] },
+    { j: "Mirzo Ulugʻbek", x: ["Alisher Navoiy", "Amir Temur", "Ahmad al-Fargʻoniy"], i: ["600 yilligi Parijdagi YuNESKOda nishonlangan.", "1994-yil uning yili deb eʼlon qilingan.", "Samarqanddagi rasadxona asoschisi."] },
+    { j: "Amir Temur", x: ["Mirzo Ulugʻbek", "Jaloliddin Manguberdi", "Alisher Navoiy"], i: ["1996-yilda 660 yilligi nishonlangan.", "Toshkent, Samarqand, Shahrisabzda haykali bor.", "Sohibqiron, Temuriylar davlati asoschisi."] },
+    { j: "Buxoro", x: ["Xiva", "Termiz", "Samarqand"], i: ["2025-yilda ilk biennale oʻtgan.", "2020-yilda Islom dunyosining madaniyat poytaxti.", "1997-yilda 2500 yilligi nishonlangan shahar (Xiva bilan birga)."] },
+    { j: "Samarqand", x: ["Buxoro", "Toshkent", "Shahrisabz"], i: ["Imom Buxoriy xalqaro markazi shu yerda.", "2007-yilda 2750 yilligi nishonlangan.", "Amir Temur davlatining poytaxti."] },
+    { j: "Toshkent", x: ["Samarqand", "Buxoro", "Termiz"], i: ["2009-yilda 2200 yilligi nishonlangan.", "2007-yilda Islom madaniyati poytaxti deb eʼlon qilingan.", "Oʻzbekiston poytaxti."] },
+    { j: "Shahrisabz", x: ["Termiz", "Margʻilon", "Qarshi"], i: ["Xalqaro maqom sanʼati festivali oʻtkaziladi.", "2003-yilda 2700 yilligi nishonlangan.", "Amir Temurning tugʻilgan yurti."] },
+    { j: "«Lazgi»", x: ["«Shashmaqom»", "«Askiya»", "«Katta ashula»"], i: ["2019-yilda YuNESKO roʻyxatiga kirgan.", "Xorazmdan kelib chiqqan.", "Mashhur xalq raqsi."] },
+    { j: "«Shashmaqom»", x: ["«Lazgi»", "«Askiya»", "«Katta ashula»"], i: ["2008-yilda YuNESKO roʻyxatiga kirgan.", "Oʻzbek milliy maqom sanʼati markazi bilan bogʻliq.", "Olti maqomdan iborat mumtoz musiqa."] },
+    { j: "«Askiya»", x: ["«Lazgi»", "«Shashmaqom»", "Palov"], i: ["2014-yilda YuNESKO roʻyxatiga kirgan.", "Soʻz oʻyinlariga asoslanadi.", "Hazil-mutoyiba sanʼati."] },
+    { j: "ISESCO", x: ["YuNESKO", "BMT", "FIFA"], i: ["Islom hamkorlik tashkiloti bilan bogʻliq.", "2007-yilda Toshkentni Islom madaniyati poytaxti deb eʼlon qilgan.", "Islom taʼlim, fan va madaniyat tashkiloti."] },
+    { j: "«Shahidlar xotirasi»", x: ["Temuriylar tarixi muzeyi", "«Turkiston» saroyi", "Milliy kutubxona"], i: ["Boʻzsuv kanali boʻyida joylashgan.", "2000-yil 12-mayda ochilgan.", "Qatagʻon qurbonlari xotirasiga bagʻishlangan majmua."] },
+    { j: "Xalqlar doʻstligi kuni", x: ["Navroʻz", "Xotira va qadrlash kuni", "Mustaqillik kuni"], i: ["2021-yildagi qonun bilan belgilangan.", "Millatlararo totuvlikni ulugʻlaydi.", "30-iyulda nishonlanadi."] }
+  ],
+  voqealar: [
+    { t: "Navroʻz qayta umumxalq bayrami boʻldi", v: 1991.22, y: "1991-yil 21-mart" },
+    { t: "Alisher Navoiyning 550 yilligi nishonlandi", v: 1991.5, y: "1991-yil" },
+    { t: "Hayitlar dam olish kuni deb eʼlon qilindi", v: 1992.24, y: "1992-yil 27-mart" },
+    { t: "Toshkentda Amir Temur haykali oʻrnatildi", v: 1993.6, y: "1993-yil" },
+    { t: "«Turkiston» saroyi faoliyat boshladi", v: 1993.7, y: "1993-yil sentabr" },
+    { t: "«Maʼnaviyat va maʼrifat» markazi tuzildi", v: 1994.31, y: "1994-yil 23-aprel" },
+    { t: "Ulugʻbekning 600 yilligi Parijda nishonlandi", v: 1994.81, y: "1994-yil 24-oktabr" },
+    { t: "Amir Temurning 660 yilligi nishonlandi", v: 1996.5, y: "1996-yil" },
+    { t: "Buxoro va Xivaning 2500 yilligi nishonlandi", v: 1997.8, y: "1997-yil oktabr" },
+    { t: "Ahmad al-Fargʻoniyning 1200 yilligi nishonlandi", v: 1998.78, y: "1998-yil oktabr" },
+    { t: "«Shahidlar xotirasi» majmuasi ochildi", v: 2000.36, y: "2000-yil 12-may" },
+    { t: "Termizning 2500 yilligi nishonlandi", v: 2002.5, y: "2002-yil" },
+    { t: "Shahrisabzning 2700 yilligi nishonlandi", v: 2003.5, y: "2003-yil" },
+    { t: "Toshkent Islom madaniyati poytaxti deb eʼlon qilindi", v: 2007.05, y: "2007-yil yanvar" },
+    { t: "Samarqandning 2750 yilligi nishonlandi", v: 2007.7, y: "2007-yil" },
+    { t: "Toshkentning 2200 yilligi nishonlandi", v: 2009.7, y: "2009-yil" },
+    { t: "«Lazgi» YuNESKO roʻyxatiga kiritildi", v: 2019.9, y: "2019-yil" },
+    { t: "Xalqlar doʻstligi kuni qonun bilan belgilandi", v: 2021.5, y: "2021-yil" }
+  ],
+  sozlar: [
+    { s: "21-martdagi bahor bayrami", j: "NAVROʻZ" },
+    { s: "Xalq uchun qimmatli urf-odat va anʼana", j: "QADRIYAT" },
+    { s: "Yillik sana, tantanali nishonlash", j: "YUBILEY" },
+    { s: "Turli din va millatlarning totuv yashashi: diniy …", j: "BAGʻRIKENGLIK" },
+    { s: "Xorazmning mashhur raqsi", j: "LAZGI" },
+    { s: "Olti maqomli mumtoz musiqa", j: "SHASHMAQOM" },
+    { s: "Soʻz oʻyiniga asoslangan hazil sanʼati", j: "ASKIYA" },
+    { s: "YuNESKO roʻyxatidagi milliy taom", j: "PALOV" },
+    { s: "Tarixiy buyumlar saqlanadigan joy", j: "MUZEY" },
+    { s: "Har ikki yilda oʻtkaziladigan sanʼat koʻrgazmasi", j: "BIENNALE" },
+    { s: "Uygʻonish davri", j: "RENESSANS" },
+    { s: "Musulmonlarning Makkaga ziyorati", j: "HAJ" },
+    { s: "2007-yilda Islom madaniyati poytaxti boʻlgan shahar", j: "TOSHKENT" },
+    { s: "Mudofaa vazirligi huzuridagi teatr-studiya", j: "TURON" },
+    { s: "Kitob oʻqish madaniyati", j: "KITOBXONLIK" }
+  ],
+  taxminlar: [
+    { s: "1991-yilda Navoiy tavalludining necha yilligi nishonlangan?", j: 550 },
+    { s: "1994-yilda Ulugʻbek tavalludining necha yilligi nishonlangan?", j: 600 },
+    { s: "1996-yilda Amir Temur tavalludining necha yilligi nishonlangan?", j: 660 },
+    { s: "1997-yilda Buxoro va Xivaning necha yilligi nishonlangan?", j: 2500 },
+    { s: "Samarqandning necha yilligi 2007-yilda nishonlangan?", j: 2750 },
+    { s: "Toshkentning necha yilligi 2009-yilda nishonlangan?", j: 2200 },
+    { s: "Shahrisabzning necha yilligi 2003-yilda nishonlangan?", j: 2700 },
+    { s: "Ahmad al-Fargʻoniyning necha yilligi 1998-yilda nishonlangan?", j: 1200 },
+    { s: "Sovet davrida nechta masjid boʻlgan?", j: 89 },
+    { s: "2021-yilga kelib nechta masjid roʻyxatdan oʻtgan?", j: 2090 },
+    { s: "1991–1994-yillarda nechta muzey boʻlgan?", j: 73 },
+    { s: "2017-yilga kelib nechta muzey boʻlgan?", j: 450 },
+    { s: "2025-yilda necha ming fuqaro haj qilgan?", j: 15 },
+    { s: "Aholining necha foizi islom diniga eʼtiqod qiladi (maʼruzaga koʻra)?", j: 88 },
+    { s: "Toshkent qaysi yili Islom madaniyati poytaxti deb eʼlon qilingan?", j: 2007 }
+  ],
+  viselitsa: [
+    { s: "Bahor bayrami", j: "NAVROʻZ" },
+    { s: "Tantanali yillik sana", j: "YUBILEY" },
+    { s: "Xorazm raqsi", j: "LAZGI" },
+    { s: "Olti maqomli musiqa", j: "SHASHMAQOM" },
+    { s: "Hazil-mutoyiba sanʼati", j: "ASKIYA" },
+    { s: "YuNESKO roʻyxatidagi taom", j: "PALOV" },
+    { s: "Tarixiy buyumlar joyi", j: "MUZEY" },
+    { s: "Ikki yilda bir oʻtadigan koʻrgazma", j: "BIENNALE" },
+    { s: "Uygʻonish davri", j: "RENESSANS" },
+    { s: "Makkaga ziyorat", j: "HAJ" },
+    { s: "Harbiy teatr-studiya", j: "TURON" },
+    { s: "Kitob oʻqish madaniyati", j: "KITOBXONLIK" }
+  ]
+};

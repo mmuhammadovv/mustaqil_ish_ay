@@ -1,0 +1,140 @@
+/* 4-mavzu — Mustaqil Oʻzbekistonning tashkil topishi: qoʻshimcha oʻyinlar maʼlumoti */
+window.QOSHIMCHA = window.QOSHIMCHA || {};
+QOSHIMCHA.tarix4 = {
+  afsona: [
+    { mavzu: "Mustaqillik arafasi", gaplar: [
+      { t: "1989–1990-yillarda non, shakar va yogʻ bilan taʼminlashda uzilishlar boʻlgan.", s: true },
+      { t: "Aholi har yili qariyb 500 ming kishiga koʻpaygan.", s: true },
+      { t: "Islom Karimov 1990-yil 24-martda Prezident etib saylangan.", s: true },
+      { t: "Mustaqillik arafasida respublikada ishsizlik umuman boʻlmagan.", s: false, izoh: "Rasman tan olinmasa ham, yashirin ishsizlik oʻsib borgan." } ] },
+    { mavzu: "31-avgust", gaplar: [
+      { t: "Mustaqillik Oliy Sovetning navbatdan tashqari VI sessiyasida eʼlon qilingan.", s: true },
+      { t: "«Davlat mustaqilligi asoslari toʻgʻrisida»gi qonun 17 moddadan iborat.", s: true },
+      { t: "1-sentabr Mustaqillik kuni deb eʼlon qilingan.", s: true },
+      { t: "Mustaqillik GKChP qarori bilan eʼlon qilingan.", s: false, izoh: "Mustaqillikni Oʻzbekiston Oliy Soveti eʼlon qilgan, GKChP esa SSSRni saqlamoqchi boʻlgan." } ] },
+    { mavzu: "1991-yil kuzi", gaplar: [
+      { t: "5-sentabrda Lenin maydoni Mustaqillik maydoni deb nomlandi.", s: true },
+      { t: "6-sentabrda Mudofaa vazirligi tashkil etildi.", s: true },
+      { t: "26-sentabrda Milliy xavfsizlik xizmati tuzildi.", s: true },
+      { t: "Mustaqillikdan keyin respublika qoʻshinlari SSSR Prezidentiga boʻysungan.", s: false, izoh: "Ular Oʻzbekiston Prezidentiga boʻysundirilgan." } ] },
+    { mavzu: "Referendum", gaplar: [
+      { t: "Referendum 1991-yil 29-dekabrda oʻtkazilgan.", s: true },
+      { t: "Saylovchilarning 94,1 foizi qatnashgan.", s: true },
+      { t: "Qatnashganlarning 98,2 foizi mustaqillikni maʼqullagan.", s: true },
+      { t: "Referendum xalqaro kuzatuvchilarsiz, yashirin oʻtkazilgan.", s: false, izoh: "EXHT, AQSh, Turkiya, Malayziya kuzatuvchilari ishtirok etgan." } ] },
+    { mavzu: "Birinchi saylov", gaplar: [
+      { t: "Saylov muqobillik asosida, ikki nomzod bilan oʻtgan.", s: true },
+      { t: "Islom Karimov Xalq-demokratik partiyasidan nomzod boʻlgan.", s: true },
+      { t: "Muhammad Solih «Erk» partiyasidan qatnashgan.", s: true },
+      { t: "Saylovda faqat bitta nomzod boʻlgan.", s: false, izoh: "Ikki nomzod: Islom Karimov va Muhammad Solih." } ] },
+    { mavzu: "Islom Karimov hayoti", gaplar: [
+      { t: "Islom Karimov 1938-yil 30-yanvarda Samarqandda tugʻilgan.", s: true },
+      { t: "U Oʻrta Osiyo politexnika institutini tamomlagan.", s: true },
+      { t: "1983-yilda Moliya vaziri boʻlgan.", s: true },
+      { t: "Islom Karimov mutaxassisligi boʻyicha shifokor boʻlgan.", s: false, izoh: "U muhandis-mexanik, keyinchalik iqtisod fanlari doktori." } ] },
+    { mavzu: "Konstitutsiya loyihasi", gaplar: [
+      { t: "Loyiha komissiyasi 64 kishidan iborat boʻlgan.", s: true },
+      { t: "Birinchi nashr 1992-yil 26-sentabrda eʼlon qilingan.", s: true },
+      { t: "Ikkinchi nashr 1992-yil 21-noyabrda eʼlon qilingan.", s: true },
+      { t: "Loyiha xalqdan yashirib tayyorlangan.", s: false, izoh: "Loyiha matbuotda ikki marta umumxalq muhokamasiga qoʻyilgan." } ] },
+    { mavzu: "1992-yil Konstitutsiyasi", gaplar: [
+      { t: "Konstitutsiya 1992-yil 8-dekabrda qabul qilingan.", s: true },
+      { t: "U 6 boʻlim, 26 bob va 128 moddadan iborat boʻlgan.", s: true },
+      { t: "U Oliy Kengashning XI sessiyasida qabul qilingan.", s: true },
+      { t: "Muhokamada moddalar soni 30 taga koʻpaygan.", s: false, izoh: "Aksincha, qariyb 30 taga kamaytirilgan." } ] },
+    { mavzu: "Davlat ramzlari", gaplar: [
+      { t: "Davlat bayrogʻi 1991-yil 18-noyabrda qabul qilingan.", s: true },
+      { t: "Davlat gerbi 1992-yil 2-iyulda qabul qilingan.", s: true },
+      { t: "Madhiya soʻzlari muallifi — Abdulla Oripov.", s: true },
+      { t: "Davlat ramzlari faqat ichki bayramlarda ishlatiladi.", s: false, izoh: "Bayroq, gerb va madhiya xalqaro munosabatlarda ham qoʻllaniladi." } ] },
+    { mavzu: "Xotira", gaplar: [
+      { t: "Toshkent xalqaro aeroportiga Islom Karimov nomi berilgan.", s: true },
+      { t: "Samarqandda Islom Karimov muzeyi tashkil etilgan.", s: true },
+      { t: "Moskvada ham Islom Karimov haykali oʻrnatilgan.", s: true },
+      { t: "Islom Karimov 2026-yilgacha Prezident boʻlgan.", s: false, izoh: "U 2016-yil 2-sentabrda vafot etgan." } ] }
+  ],
+  konvertlar: [
+    { j: "Islom Karimov", x: ["Muhammad Solih", "Sharof Rashidov", "Shavkat Mirziyoyev"], i: ["1938-yil 30-yanvarda Samarqandda tugʻilgan.", "Toshkent aviatsiya zavodida muhandis boʻlgan.", "Oʻzbekistonning birinchi Prezidenti."] },
+    { j: "Muhammad Solih", x: ["Islom Karimov", "Rashidjon Nishonov", "Abdulla Oripov"], i: ["Asl ismi — Salay Madaminov.", "1 220 474 ovoz olgan.", "1991-yilgi saylovda «Erk» partiyasidan nomzod."] },
+    { j: "Referendum", x: ["Plenum", "Qasamyod", "Deklaratsiya"], i: ["1991-yil 29-dekabrda oʻtkazilgan.", "98,2 foiz «ha» degan.", "Mustaqillikni umumxalq ovozi bilan tasdiqlash."] },
+    { j: "Konstitutsiya", x: ["Deklaratsiya", "Referendum", "Farmon"], i: ["Loyihasini 64 kishilik komissiya tayyorlagan.", "1992-yilda 128 moddadan iborat boʻlgan.", "Davlatning Asosiy qonuni."] },
+    { j: "Bayroq", x: ["Gerb", "Madhiya", "Muhr"], i: ["1991-yil 18-noyabrda qabul qilingan.", "Unda yarim oy va 12 ta yulduz bor.", "Koʻk, oq va yashil rangli davlat ramzi."] },
+    { j: "Gerb", x: ["Bayroq", "Madhiya", "Orden"], i: ["1992-yil 2-iyulda qabul qilingan.", "Unda Humo qushi tasvirlangan.", "Davlatning rasmiy timsoli — muhr va hujjatlarda."] },
+    { j: "Madhiya", x: ["Bayroq", "Gerb", "Qasamyod"], i: ["Musiqasi — Mutal Burhonov.", "Soʻzlari — Abdulla Oripov.", "Tik turib tinglanadigan davlat ramzi."] },
+    { j: "Mudofaa vazirligi", x: ["Milliy xavfsizlik xizmati", "Markaziy saylov komissiyasi", "Moliya vazirligi"], i: ["Mustaqillikdan bir haftadan soʻng tuzilgan.", "Armiyani boshqaradi.", "1991-yil 6-sentabrda tashkil etilgan."] },
+    { j: "Milliy xavfsizlik xizmati", x: ["Mudofaa vazirligi", "Ichki ishlar vazirligi", "Prokuratura"], i: ["1991-yil 26-sentabrda tuzilgan.", "Prezident farmoni bilan tashkil etilgan.", "Ittifoq-respublika KGBsi negizida tuzilgan."] },
+    { j: "Mustaqillik maydoni", x: ["Amir Temur xiyoboni", "Registon", "Chorsu"], i: ["1991-yil 5-sentabrda nom olgan.", "Toshkentning bosh maydoni.", "Avvalgi nomi — Lenin maydoni."] },
+    { j: "Samarqand", x: ["Toshkent", "Buxoro", "Qarshi"], i: ["Islom Karimov muzeyi shu yerda.", "Hazrati Xizr majmuasi joylashgan.", "Islom Karimov tugʻilgan shahar."] },
+    { j: "«Oʻzbek modeli»", x: ["«Shok terapiyasi»", "«Qayta qurish»", "«Paxta ishi»"], i: ["Ijtimoiy himoyaga alohida eʼtibor bergan.", "Davlatning kuchli roliga asoslangan.", "Bosqichma-bosqich islohotlar konsepsiyasi."] },
+    { j: "Hindiston", x: ["Turkiya", "Xitoy", "AQSh"], i: ["Venkataraman va Narasimha Rao bilan uchrashuvlar.", "1991-yil 17–19-avgustdagi tashrif.", "Islom Karimovning birinchi davlat tashrifi."] },
+    { j: "1-sentabr", x: ["31-avgust", "8-dekabr", "29-dekabr"], i: ["1991-yildan umumxalq bayrami.", "Ishlanmaydigan kun.", "Mustaqillik kuni."] }
+  ],
+  voqealar: [
+    { t: "Islom Karimov tugʻildi", v: 1938.08, y: "1938-yil 30-yanvar" },
+    { t: "Islom Karimov Moliya vaziri boʻldi", v: 1983.5, y: "1983-yil" },
+    { t: "Islom Karimov Davlat reja qoʻmitasi raisi boʻldi", v: 1986.5, y: "1986-yil" },
+    { t: "Islom Karimov Kompartiya MQ birinchi kotibi boʻldi", v: 1989.48, y: "1989-yil 23-iyun" },
+    { t: "Islom Karimov Oliy Sovetda Prezident etib saylandi", v: 1990.23, y: "1990-yil 24-mart" },
+    { t: "Davlat suvereniteti Deklaratsiyasi qabul qilindi", v: 1990.47, y: "1990-yil 20-iyun" },
+    { t: "Islom Karimov Hindistonga tashrif buyurdi", v: 1991.63, y: "1991-yil 17-avgust" },
+    { t: "IIV va KGB respublikaga boʻysundirildi", v: 1991.65, y: "1991-yil 25-avgust" },
+    { t: "Mustaqillik eʼlon qilindi", v: 1991.665, y: "1991-yil 31-avgust" },
+    { t: "Mudofaa vazirligi tashkil etildi", v: 1991.68, y: "1991-yil 6-sentabr" },
+    { t: "Milliy xavfsizlik xizmati tuzildi", v: 1991.73, y: "1991-yil 26-sentabr" },
+    { t: "Davlat bayrogʻi qabul qilindi", v: 1991.88, y: "1991-yil 18-noyabr" },
+    { t: "Referendum va Prezident saylovi boʻldi", v: 1991.99, y: "1991-yil 29-dekabr" },
+    { t: "Islom Karimov qasamyod qildi", v: 1992.01, y: "1992-yil 4-yanvar" },
+    { t: "Oʻzbekiston BMTga aʼzo boʻldi", v: 1992.17, y: "1992-yil mart" },
+    { t: "Davlat gerbi qabul qilindi", v: 1992.5, y: "1992-yil 2-iyul" },
+    { t: "Konstitutsiya qabul qilindi", v: 1992.93, y: "1992-yil 8-dekabr" },
+    { t: "Islom Karimov vafot etdi", v: 2016.67, y: "2016-yil 2-sentabr" }
+  ],
+  sozlar: [
+    { s: "Davlatning boshqalarga qaram boʻlmasligi", j: "MUSTAQILLIK" },
+    { s: "Umumxalq ovoz berishi", j: "REFERENDUM" },
+    { s: "Davlatning Asosiy qonuni", j: "KONSTITUTSIYA" },
+    { s: "Koʻk, oq, yashil davlat ramzi", j: "BAYROQ" },
+    { s: "Humo qushi tasvirlangan davlat ramzi", j: "GERB" },
+    { s: "Tik turib tinglanadigan davlat ramzi", j: "MADHIYA" },
+    { s: "Lavozimga kirishda beriladigan tantanali vaʼda", j: "QASAMYOD" },
+    { s: "Birinchi Prezident tugʻilgan shahar", j: "SAMARQAND" },
+    { s: "Muhammad Solih partiyasi", j: "ERK" },
+    { s: "Bir nechta nomzoddan tanlash imkoni", j: "MUQOBILLIK" },
+    { s: "Davlatning oliy hokimiyatga egaligi", j: "SUVERENITET" },
+    { s: "Karimov ishlagan zavod: Toshkent … zavodi", j: "AVIATSIYA" },
+    { s: "Saylov natijasini aniqlovchi: Markaziy saylov …", j: "KOMISSIYASI" },
+    { s: "Mustaqillikdan keyin qoʻshilgan hamdoʻstlik", j: "MDH" },
+    { s: "Islohotlar konsepsiyasi: «oʻzbek …»", j: "MODELI" }
+  ],
+  taxminlar: [
+    { s: "Mustaqillik qaysi yili eʼlon qilingan?", j: 1991 },
+    { s: "«Davlat mustaqilligi asoslari toʻgʻrisida»gi qonun nechta moddadan iborat?", j: 17 },
+    { s: "Referendumda necha foiz mustaqillikni maʼqullagan (butun qismi)?", j: 98 },
+    { s: "Referendumda saylovchilarning necha foizi qatnashgan (butun qismi)?", j: 94 },
+    { s: "Saylovda Islom Karimov necha foiz ovoz olgan (butun qismi)?", j: 87 },
+    { s: "Muhammad Solih necha foiz ovoz olgan (butun qismi)?", j: 12 },
+    { s: "Konstitutsiya komissiyasi necha kishidan iborat boʻlgan?", j: 64 },
+    { s: "1992-yilgi Konstitutsiyada nechta modda boʻlgan?", j: 128 },
+    { s: "1992-yilgi Konstitutsiya nechta bobdan iborat boʻlgan?", j: 26 },
+    { s: "1992-yilgi Konstitutsiya nechta boʻlimdan iborat boʻlgan?", j: 6 },
+    { s: "Islom Karimov qaysi yili tugʻilgan?", j: 1938 },
+    { s: "Islom Karimov qaysi yili vafot etgan?", j: 2016 },
+    { s: "Mudofaa vazirligi sentabrning nechanchi kuni tuzilgan?", j: 6 },
+    { s: "Aholi har yili necha ming kishiga koʻpaygan?", j: 500 },
+    { s: "Bayroqdagi yulduzlar soni nechta?", j: 12 }
+  ],
+  viselitsa: [
+    { s: "Davlatning qaram boʻlmasligi", j: "MUSTAQILLIK" },
+    { s: "Umumxalq ovoz berishi", j: "REFERENDUM" },
+    { s: "Asosiy qonun", j: "KONSTITUTSIYA" },
+    { s: "Koʻk, oq, yashil davlat ramzi", j: "BAYROQ" },
+    { s: "Humo qushi tasvirlangan ramz", j: "GERB" },
+    { s: "Tik turib tinglanadigan ramz", j: "MADHIYA" },
+    { s: "Tantanali vaʼda", j: "QASAMYOD" },
+    { s: "Birinchi Prezident tugʻilgan shahar", j: "SAMARQAND" },
+    { s: "Bir nechta nomzoddan tanlash", j: "MUQOBILLIK" },
+    { s: "Davlat egaligi, oliy hokimiyat", j: "SUVERENITET" },
+    { s: "Toshkent … zavodi (Karimov ishlagan)", j: "AVIATSIYA" },
+    { s: "Muhammad Solih partiyasi", j: "ERK" }
+  ]
+};

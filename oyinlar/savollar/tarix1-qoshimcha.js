@@ -1,0 +1,142 @@
+/* 1-mavzu (1-seminar) — Mustaqillik gʻoyalarining tarixiy ildizlari: qoʻshimcha oʻyinlar maʼlumoti */
+window.QOSHIMCHA = window.QOSHIMCHA || {};
+QOSHIMCHA.tarix1 = {
+  afsona: [
+    { mavzu: "Qadimgi davlatlar", gaplar: [
+      { t: "Xorazm, Baqtriya, Soʻgʻd, Fargʻona va Margʻiyona — Oʻzbekiston hududidagi qadimgi davlatlar.", s: true },
+      { t: "Kushon podsholigi davrida Buyuk Ipak yoʻli rivojlangan.", s: true },
+      { t: "Arab istilosi VIII asrda boʻlgan.", s: true },
+      { t: "Islom dini mintaqaga XX asrda kirib kelgan.", s: false, izoh: "Islom VIII asrda arab istilosi bilan tarqalgan." } ] },
+    { mavzu: "Qahramonlar", gaplar: [
+      { t: "Shiroq fors qoʻshinini suvsiz sahroga boshlab borgan.", s: true },
+      { t: "Spitamen Aleksandr Makedonskiyga qarshi kurashgan.", s: true },
+      { t: "Jaloliddin Manguberdi Chingizxonga qarshi taslim boʻlmay kurashgan.", s: true },
+      { t: "Spitamen Rossiya imperiyasiga qarshi qoʻzgʻolon koʻtargan.", s: false, izoh: "Spitamen miloddan avvalgi IV asrda makedonlarga qarshi kurashgan." } ] },
+    { mavzu: "Amir Temur", gaplar: [
+      { t: "Amir Temur 1336–1405-yillarda yashagan.", s: true },
+      { t: "U 30 dan ortiq muvaffaqiyatli harbiy yurish qilgan.", s: true },
+      { t: "Uning davrida Samarqand Sharqning madaniy markaziga aylangan.", s: true },
+      { t: "Temuriylar davlatining poytaxti Moskva boʻlgan.", s: false, izoh: "Temuriylar imperiyasining poytaxti — Samarqand." } ] },
+    { mavzu: "Ulugʻbek maktabi", gaplar: [
+      { t: "Ulugʻbek Samarqandda rasadxona qurdirgan.", s: true },
+      { t: "«Ziji Koʻragoniy»da mingdan ortiq yulduz haqida maʼlumot bor.", s: true },
+      { t: "Jamshid al-Koshiy π sonini aniq hisoblagan.", s: true },
+      { t: "Ulugʻbek Amir Temurning otasi boʻlgan.", s: false, izoh: "Ulugʻbek — Amir Temurning nabirasi." } ] },
+    { mavzu: "Adabiyot va sanʼat", gaplar: [
+      { t: "Alisher Navoiy turkiy adabiy anʼananing asoschisi hisoblanadi.", s: true },
+      { t: "Kamoliddin Behzod Hirot miniatyura maktabining ramzi boʻlgan.", s: true },
+      { t: "Goʻri Amir va Bibixonim Temuriylar davrida barpo etilgan.", s: true },
+      { t: "Behzod mashhur astronom boʻlgan.", s: false, izoh: "Kamoliddin Behzod — miniatyura rassomi." } ] },
+    { mavzu: "Mustamlaka davri", gaplar: [
+      { t: "Turkiston general-gubernatorligi 1867-yilda tuzilgan.", s: true },
+      { t: "Mustamlaka iqtisodiyoti paxta yetishtirishga moslashtirilgan.", s: true },
+      { t: "1898-yilgi Andijon qoʻzgʻoloniga Dukchi Eshon boshchilik qilgan.", s: true },
+      { t: "Mustamlaka davrida mahalliy aholi boshqaruvda toʻliq ishtirok etgan.", s: false, izoh: "Mahalliy aholi boshqaruvda ishtirok etishdan mahrum qilingan." } ] },
+    { mavzu: "Jadidlar", gaplar: [
+      { t: "«Jadid» soʻzi «yangi» degan maʼnoni anglatadi.", s: true },
+      { t: "Usuli jadid maktablarida dunyoviy fanlar ona tilida oʻqitilgan.", s: true },
+      { t: "«Taraqqiy», «Shuhrat», «Hurriyat» — jadid gazetalari.", s: true },
+      { t: "Jadidlar taʼlimga qarshi chiqqan.", s: false, izoh: "Aksincha, jadidlar maʼrifat va taʼlim islohoti tarafdori boʻlgan." } ] },
+    { mavzu: "Turkiston muxtoriyati", gaplar: [
+      { t: "Turkiston (Qoʻqon) muxtoriyati 1917-yilda eʼlon qilingan.", s: true },
+      { t: "Muxtoriyat 1918-yil fevralda bolsheviklar tomonidan bostirilgan.", s: true },
+      { t: "Muxtoriyat tuzilishida jadidlar muhim rol oʻynagan.", s: true },
+      { t: "Muxtoriyat 72 yil faoliyat yuritgan.", s: false, izoh: "U atigi 72 kun yashagan." } ] },
+    { mavzu: "Oʻzbekiston SSR", gaplar: [
+      { t: "Oʻzbekiston SSR 1924-yil 27-oktabrda tashkil etilgan.", s: true },
+      { t: "Dastlab poytaxt Buxoro, keyin Samarqand, 1930-yil oxiridan Toshkent boʻlgan.", s: true },
+      { t: "1926-yilda respublika aholisi 5 milliondan oshgan.", s: true },
+      { t: "Sovet davrida barcha muhim qarorlar Toshkentda mustaqil qabul qilingan.", s: false, izoh: "Muhim qarorlar Moskvada, KPSS Markaziy Qoʻmitasida qabul qilingan." } ] },
+    { mavzu: "Qatagʻon", gaplar: [
+      { t: "1937–1938-yillar repressiyasi «Buyuk terror» deb ataladi.", s: true },
+      { t: "Fitrat, Choʻlpon va Qodiriy 1938-yil 4-oktabrda otib tashlangan.", s: true },
+      { t: "«Shahidlar xotirasi» majmuasi 2000-yil 12-mayda ochilgan.", s: true },
+      { t: "Qatagʻon qurbonlarini yod etish kuni — 1-yanvar.", s: false, izoh: "Bu kun har yili 31-avgustda nishonlanadi." } ] }
+  ],
+  konvertlar: [
+    { j: "Shiroq", x: ["Spitamen", "Jaloliddin Manguberdi", "Dukchi Eshon"], i: ["Miloddan avvalgi VI asrda yashagan Xorazm qahramoni.", "Fors podshosi Doro I ga qarshi kurashgan.", "Dushman qoʻshinini suvsiz sahroga boshlab borgan choʻpon."] },
+    { j: "Spitamen", x: ["Shiroq", "Amir Temur", "Ibrohimbek"], i: ["Miloddan avvalgi IV asrda yashagan.", "Partizanlik urushi taktikasini qoʻllagan.", "Soʻgʻdda Aleksandr Makedonskiyga qarshi qoʻzgʻolonga boshchilik qilgan."] },
+    { j: "Jaloliddin Manguberdi", x: ["Spitamen", "Muhammad Shayboniy", "Mirzo Ulugʻbek"], i: ["1199–1231-yillarda yashagan.", "Qoʻshini yengilsa ham taslim boʻlmagan.", "Xorazmshohlarning soʻnggi sultoni, Chingizxonga qarshi kurashgan."] },
+    { j: "Amir Temur", x: ["Mirzo Ulugʻbek", "Jaloliddin Manguberdi", "Muhammad Shayboniy"], i: ["1336–1405-yillarda yashagan.", "30 dan ortiq harbiy yurish qilgan.", "Sohibqiron; Temuriylar davlatining asoschisi."] },
+    { j: "Mirzo Ulugʻbek", x: ["Amir Temur", "Alisher Navoiy", "Jomiy"], i: ["1394–1449-yillarda yashagan.", "Hukmdor va olim-astronom.", "Samarqandda rasadxona qurdirib, «Ziji Koʻragoniy»ni yaratgan."] },
+    { j: "Jamshid al-Koshiy", x: ["Qozizoda Rumiy", "Kamoliddin Behzod", "Ibn Sino"], i: ["1382–1429-yillarda yashagan.", "Ulugʻbek saroyidagi olim.", "π sonini aniq hisoblagan matematik."] },
+    { j: "Alisher Navoiy", x: ["Jomiy", "Abdulla Qodiriy", "Choʻlpon"], i: ["1441–1501-yillarda yashagan.", "Fors va turkiy tillarda ijod qilgan.", "Turkiy adabiy anʼananing asoschisi."] },
+    { j: "Kamoliddin Behzod", x: ["Jamshid al-Koshiy", "Alisher Navoiy", "Qozizoda Rumiy"], i: ["1455–1535-yillarda yashagan.", "Nafis va batafsil asarlari bilan mashhur.", "Hirot miniatyura maktabining ramzi boʻlgan rassom."] },
+    { j: "Dukchi Eshon", x: ["Irgash Polvon", "Spitamen", "Munavvarqori"], i: ["Mustamlaka zulmiga qarshi chiqqan.", "Qoʻzgʻoloni bostirilgan, lekin norozilik ramziga aylangan.", "1898-yilgi Andijon qoʻzgʻoloni rahbari."] },
+    { j: "Jadidlar", x: ["Bosmachilar", "Bolsheviklar", "Somoniylar"], i: ["1930-yillarda «burjua millatchilari» deb qatagʻon qilingan.", "Gazeta, teatr va darsliklar yaratgan.", "Usuli jadid maktablarini ochgan maʼrifatparvarlar."] },
+    { j: "Abdulla Qodiriy", x: ["Abdurauf Fitrat", "Alisher Navoiy", "Choʻlpon"], i: ["1894–1938-yillarda yashagan.", "«Mehrobdan chayon» romanini yozgan.", "«Oʻtkan kunlar» romani muallifi."] },
+    { j: "Choʻlpon", x: ["Abdurauf Fitrat", "Abdulla Qodiriy", "Behbudiy"], i: ["Fitratning shogirdi.", "«Buzilgan oʻlkaga» sheʼrini yozgan.", "«Xalq — dengiz, xalq — toʻlqin, xalq — kuch» satrlari muallifi."] },
+    { j: "Turkiston muxtoriyati", x: ["Turkiston general-gubernatorligi", "Buxoro xonligi", "Oʻzbekiston SSR"], i: ["Fevral inqilobidan keyin tuzilgan.", "Jadidlar tuzilishida muhim rol oʻynagan.", "1917-yilda eʼlon qilinib, atigi 72 kun yashagan."] },
+    { j: "Oʻzbekiston SSR", x: ["Turkiston muxtoriyati", "Buxoro xonligi", "Turkiston general-gubernatorligi"], i: ["Birinchi poytaxti — Buxoro.", "Milliy-hududiy chegaralanish natijasida tuzilgan.", "1924-yil 27-oktabrda tashkil etilgan."] }
+  ],
+  voqealar: [
+    { t: "Amir Temur tugʻildi", v: 1336, y: "1336-yil" },
+    { t: "Temuriylar imperiyasiga asos solindi", v: 1370, y: "1370-yil" },
+    { t: "Mirzo Ulugʻbek tugʻildi", v: 1394, y: "1394-yil" },
+    { t: "Amir Temur vafot etdi", v: 1405, y: "1405-yil" },
+    { t: "Alisher Navoiy tugʻildi", v: 1441, y: "1441-yil" },
+    { t: "Mirzo Ulugʻbek vafot etdi", v: 1449, y: "1449-yil" },
+    { t: "Kamoliddin Behzod tugʻildi", v: 1455, y: "1455-yil" },
+    { t: "Shayboniylar hokimiyat tepasiga keldi", v: 1500, y: "1500-yil" },
+    { t: "Temuriylar imperiyasi barham topdi", v: 1507, y: "1507-yil" },
+    { t: "Turkiston general-gubernatorligi tuzildi", v: 1867, y: "1867-yil" },
+    { t: "Dukchi Eshon boshchiligida Andijon qoʻzgʻoloni boʻldi", v: 1898, y: "1898-yil" },
+    { t: "Abdulla Qodiriy tugʻildi", v: 1894, y: "1894-yil" },
+    { t: "Turkiston (Qoʻqon) muxtoriyati eʼlon qilindi", v: 1917.9, y: "1917-yil" },
+    { t: "Muxtoriyat bolsheviklar tomonidan bostirildi", v: 1918.15, y: "1918-yil fevral" },
+    { t: "«Yosh oʻzbek shoirlari» toʻplami nashr etildi", v: 1922.5, y: "1922-yil" },
+    { t: "Oʻzbekiston SSR tashkil etildi", v: 1924.82, y: "1924-yil 27-oktabr" },
+    { t: "Toshkent Oʻzbekiston SSR poytaxti boʻldi", v: 1930.95, y: "1930-yil oxiri" },
+    { t: "«Antisovet elementlar toʻgʻrisida»gi qaror chiqdi", v: 1937.5, y: "1937-yil 2-iyul" },
+    { t: "Fitrat, Choʻlpon va Qodiriy otib tashlandi", v: 1938.76, y: "1938-yil 4-oktabr" },
+    { t: "«Shahidlar xotirasi» majmuasi ochildi", v: 2000.36, y: "2000-yil 12-may" }
+  ],
+  sozlar: [
+    { s: "Arab tilida «yangi» degan soʻz", j: "JADID" },
+    { s: "Paxtaning sovet davridagi nomi: «oq …»", j: "OLTIN" },
+    { s: "Boshqa davlat hukmronligidagi oʻlka", j: "MUSTAMLAKA" },
+    { s: "Zoʻravonlik bilan bostirish siyosati", j: "REPRESSIYA" },
+    { s: "Ulugʻbek Samarqandda qurdirgan ilmiy inshoot", j: "RASADXONA" },
+    { s: "Kichik, nafis rasm; Behzod sanʼati", j: "MINIATYURA" },
+    { s: "Oʻzini oʻzi boshqarish huquqi (1917-yil Qoʻqonda eʼlon qilingan)", j: "MUXTORIYAT" },
+    { s: "Uygʻonish davri", j: "RENESSANS" },
+    { s: "Amir Temurning unvoni", j: "SOHIBQIRON" },
+    { s: "Temuriylar poytaxti", j: "SAMARQAND" },
+    { s: "Sovet davrida majburiy mehnat lagerlari tizimi", j: "GULAG" },
+    { s: "Oʻzbekiston SSRning birinchi poytaxti", j: "BUXORO" },
+    { s: "Ulugʻbek saroyidagi olim Qozizoda …", j: "RUMIY" },
+    { s: "1898-yilgi qoʻzgʻolon boʻlgan shahar", j: "ANDIJON" },
+    { s: "Sovet hokimiyati jadidlarga qoʻygan ayblov: burjua …", j: "MILLATCHILARI" }
+  ],
+  taxminlar: [
+    { s: "Amir Temur qaysi yili tugʻilgan?", j: 1336 },
+    { s: "Amir Temur nechtadan ortiq harbiy yurish qilgan?", j: 30 },
+    { s: "Mirzo Ulugʻbek qaysi yili tugʻilgan?", j: 1394 },
+    { s: "Alisher Navoiy qaysi yili tugʻilgan?", j: 1441 },
+    { s: "Temuriylar imperiyasi qaysi yili barham topgan?", j: 1507 },
+    { s: "Turkiston general-gubernatorligi qaysi yili tuzilgan?", j: 1867 },
+    { s: "Andijon qoʻzgʻoloni qaysi yili boʻlgan?", j: 1898 },
+    { s: "Turkiston muxtoriyati necha kun yashagan?", j: 72 },
+    { s: "Oʻzbekiston SSR qaysi yili tashkil etilgan?", j: 1924 },
+    { s: "Oʻzbekiston SSR tashkil topganda maydoni necha ming km² boʻlgan?", j: 312 },
+    { s: "1926-yilda respublika aholisi necha million kishidan oshgan?", j: 5 },
+    { s: "Toshkent qaysi yil oxiridan poytaxt boʻlgan?", j: 1930 },
+    { s: "«Buyuk terror» qarori qaysi yili chiqqan?", j: 1937 },
+    { s: "Abdulla Qodiriy qaysi yili tugʻilgan?", j: 1894 },
+    { s: "«Shahidlar xotirasi» majmuasi qaysi yili ochilgan?", j: 2000 }
+  ],
+  viselitsa: [
+    { s: "Arab tilida «yangi»", j: "JADID" },
+    { s: "Fors qoʻshinini sahroga adashtirgan qahramon", j: "SHIROQ" },
+    { s: "Soʻgʻdda makedonlarga qarshi kurashgan sarkarda", j: "SPITAMEN" },
+    { s: "Ulugʻbek qurdirgan ilmiy inshoot", j: "RASADXONA" },
+    { s: "Uygʻonish davri", j: "RENESSANS" },
+    { s: "Qatagʻon, zoʻravonlik bilan bostirish", j: "REPRESSIYA" },
+    { s: "Temuriylar poytaxti", j: "SAMARQAND" },
+    { s: "1917-yilda Qoʻqonda eʼlon qilingan …", j: "MUXTORIYAT" },
+    { s: "Behzod sanʼati — nafis kichik rasm", j: "MINIATYURA" },
+    { s: "Oʻzbekiston SSRning birinchi poytaxti", j: "BUXORO" },
+    { s: "Amir Temurning unvoni", j: "SOHIBQIRON" },
+    { s: "Mehnat lagerlari tizimi", j: "GULAG" }
+  ]
+};

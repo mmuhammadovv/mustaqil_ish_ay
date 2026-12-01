@@ -1,0 +1,140 @@
+/* 7-mavzu — Ijtimoiy sohadagi islohotlar: qoʻshimcha oʻyinlar maʼlumoti */
+window.QOSHIMCHA = window.QOSHIMCHA || {};
+QOSHIMCHA.tarix7 = {
+  afsona: [
+    { mavzu: "Ijtimoiy siyosat bosqichlari", gaplar: [
+      { t: "1993-yilda pensiya tizimining qonunchilik asoslari shakllangan.", s: true },
+      { t: "1997-yilda Kadrlar tayyorlash milliy dasturi qabul qilingan.", s: true },
+      { t: "2023-yilgi Konstitutsiyada Oʻzbekiston ijtimoiy davlat deb mustahkamlangan.", s: true },
+      { t: "Mustaqillik yillarida pensiya va nafaqalar butunlay bekor qilingan.", s: false, izoh: "Aksincha, nafaqalar joriy etilib, muntazam oshirib borilgan." } ] },
+    { mavzu: "Manzilli himoya", gaplar: [
+      { t: "«Temir daftar» 2017-yildan joriy etilgan.", s: true },
+      { t: "Yagona elektron reyestr PQ-5172-son qaror bilan joriy etilgan.", s: true },
+      { t: "2020-yildan kambagʻallikka qarshi kurash ustuvor yoʻnalish boʻldi.", s: true },
+      { t: "2016-yilgacha yordam faqat manzilli, raqamli tizim orqali berilgan.", s: false, izoh: "2016-yilgacha tizim asosan umumiy va tenglashtiruvchi boʻlgan." } ] },
+    { mavzu: "Nafaqalar", gaplar: [
+      { t: "1994-yil 24-avgustda kam taʼminlangan oilalar haqida farmon chiqqan.", s: true },
+      { t: "1994-yil sentabridan bolali oilalarga yagona nafaqa joriy etilgan.", s: true },
+      { t: "Nafaqa mahalla fuqarolar yigʻinlari orqali berila boshlagan.", s: true },
+      { t: "Nafaqalar faqat chet el fuqarolariga berilgan.", s: false, izoh: "Nafaqalar muhtoj Oʻzbekiston oilalariga berilgan." } ] },
+    { mavzu: "Bandlik", gaplar: [
+      { t: "«Aholini ish bilan taʼminlash toʻgʻrisida»gi qonun 1992-yilda qabul qilingan.", s: true },
+      { t: "2011-yildan har yili Bandlik dasturlari tasdiqlangan.", s: true },
+      { t: "2020-yildan agrar klasterlar tizimi joriy etilgan.", s: true },
+      { t: "2010-yilga kelib hunarmandchilikda hech kim ishlamagan.", s: false, izoh: "2010-yilga kelib bu sohada 200 mingdan ortiq kishi band boʻlgan." } ] },
+    { mavzu: "Sogʻliqni saqlash", gaplar: [
+      { t: "«Fuqarolar sogʻligʻini saqlash toʻgʻrisida»gi qonun 1996-yilda qabul qilingan.", s: true },
+      { t: "2009-yilda 11 ta ixtisoslashtirilgan tibbiyot markazi ochilgan.", s: true },
+      { t: "Umr koʻrish davomiyligi 66 yoshdan 73 yoshga yetgan.", s: true },
+      { t: "Bolalar oʻlimi 1991–2015-yillarda ikki baravar oshgan.", s: false, izoh: "Aksincha, 1000 chaqaloqqa 34 tadan 11 tagacha kamaygan." } ] },
+    { mavzu: "Tibbiyot 2016-yildan keyin", gaplar: [
+      { t: "2018-yilda «Ona va bola salomatligi» dasturi ishga tushgan.", s: true },
+      { t: "2021-yilda majburiy tibbiy sugʻurta Sirdaryoda sinov tariqasida boshlangan.", s: true },
+      { t: "2022-yilga kelib 150 mingdan ortiq tibbiyot xodimi ishlagan.", s: true },
+      { t: "Pandemiya davrida yangi klinikalar qurilmagan.", s: false, izoh: "Yangi yuqumli kasalliklar klinikalari qurilgan va emlash tashkil etilgan." } ] },
+    { mavzu: "Xotin-qizlar", gaplar: [
+      { t: "1992-yilgi Konstitutsiyada ayollar va erkaklar teng huquqli deb belgilangan.", s: true },
+      { t: "2019-yilda ayollarni tazyiq va zoʻravonlikdan himoya qilish qonuni qabul qilingan.", s: true },
+      { t: "2004-yilda partiya roʻyxatlarida ayollar uchun kamida 30 foiz meʼyor belgilangan.", s: true },
+      { t: "«Zulfiya» mukofoti erkak sportchilarga beriladi.", s: false, izoh: "«Zulfiya» mukofoti iqtidorli qizlarga beriladi." } ] },
+    { mavzu: "Uy-joy", gaplar: [
+      { t: "1996-yilda «Uy-joy munosabatlari toʻgʻrisida»gi qonun qabul qilingan.", s: true },
+      { t: "2009-yildan qishloqlarda namunaviy uy-joy massivlari qurila boshlagan.", s: true },
+      { t: "2018-yilda Oʻzbekiston Ipoteka kompaniyasi tashkil etilgan.", s: true },
+      { t: "2021-yilda bironta ham uy foydalanishga topshirilmagan.", s: false, izoh: "2021-yilning oʻzida 45 mingdan ortiq kvartira va uy topshirilgan." } ] },
+    { mavzu: "Yoshlar siyosati", gaplar: [
+      { t: "30 yoshgacha boʻlgan yoshlar aholining 60 foizini tashkil etadi.", s: true },
+      { t: "1997-yilda «Umid» jamgʻarmasi tashkil etilgan.", s: true },
+      { t: "«El-yurt umidi» orqali qariyb 2 ming yosh xorijda oʻqigan.", s: true },
+      { t: "Oʻzbekiston yoshlar ittifoqi 1991-yilda tuzilgan.", s: false, izoh: "U 2017-yil 30-iyunda «Kamolot» oʻrnida tuzilgan." } ] },
+    { mavzu: "Korrupsiyaga qarshi kurash", gaplar: [
+      { t: "Korrupsiyaga qarshi kurashish qonuni 2017-yil 3-yanvarda qabul qilingan.", s: true },
+      { t: "Korrupsiyaga qarshi kurashish agentligi 2020-yil 29-iyunda tuzilgan.", s: true },
+      { t: "Korrupsiya haqida ishonch telefonlari orqali xabar berish mumkin.", s: true },
+      { t: "Korrupsiyaga qarshi kurash faqat militsiyaning ishi.", s: false, izoh: "Bunda butun jamiyat — NNT, mahalla, OAV va har bir fuqaro ishtirok etishi kerak." } ] }
+  ],
+  konvertlar: [
+    { j: "«Temir daftar»", x: ["«Ayollar daftari»", "«Yoshlar daftari»", "Yagona reyestr"], i: ["2017-yildan joriy etilgan.", "Har bir mahalladagi muhtoj oilalar roʻyxati.", "Nomida metall bor ijtimoiy daftar."] },
+    { j: "«Ayollar daftari»", x: ["«Temir daftar»", "«Yoshlar daftari»", "«Oltin daftar»"], i: ["2018-yildan joriy etilgan.", "Mahallalardagi xotin-qizlar ehtiyojlarini aniqlaydi.", "Xotin-qizlarga manzilli yordam daftari."] },
+    { j: "Ijtimoiy himoya yagona reyestri", x: ["«Temir daftar»", "Bandlik dasturi", "Ipoteka"], i: ["PQ-5172-son qaror bilan joriy etilgan.", "Daromad, mulk va oila tarkibini birlashtiradi.", "2021-yildagi elektron nafaqalar bazasi."] },
+    { j: "«Har bir oila — tadbirkor»", x: ["«Temir daftar»", "«El-yurt umidi»", "«Umid»"], i: ["2018-yildan amalga oshirilgan.", "Mikrokreditlar ajratadi.", "Oilaviy biznesni qoʻllovchi dastur."] },
+    { j: "«El-yurt umidi»", x: ["«Umid»", "«Kamolot»", "IT Park"], i: ["2018-yil 25-sentabrda tashkil etilgan.", "Qariyb 2 ming yosh orqali oʻqigan.", "Xorijda taʼlim olishga yordam beruvchi jamgʻarma."] },
+    { j: "«Umid»", x: ["«El-yurt umidi»", "«Kamolot»", "«Mard oʻgʻlon»"], i: ["1997-yildagi farmon bilan tuzilgan.", "Iqtidorli yoshlarni qoʻllagan.", "Xorijda oʻqishga yordam bergan birinchi jamgʻarma."] },
+    { j: "Oʻzbekiston yoshlar ittifoqi", x: ["«El-yurt umidi»", "«Umid»", "IT Park"], i: ["2017-yil 30-iyunda tuzilgan.", "Oʻquvchi, talaba va ishlayotgan yoshlarni birlashtiradi.", "«Kamolot»ning huquqiy vorisi."] },
+    { j: "«Zulfiya» mukofoti", x: ["«Mard oʻgʻlon»", "«Kelajak bunyodkori»", "Davlat mukofoti"], i: ["1999-yil 10-iyunda taʼsis etilgan.", "Mashhur shoira nomi bilan atalgan.", "Iqtidorli qizlar uchun davlat mukofoti."] },
+    { j: "«Mard oʻgʻlon»", x: ["«Zulfiya»", "«Kelajak bunyodkori»", "«Umid»"], i: ["2017-yil 5-iyulda taʼsis etilgan.", "Yigitlar uchun mukofot.", "Jasorat va vatanparvarlik uchun davlat mukofoti."] },
+    { j: "Korrupsiyaga qarshi kurashish agentligi", x: ["Bosh prokuratura", "Adliya vazirligi", "Ichki ishlar vazirligi"], i: ["2020-yil 29-iyunda tuzilgan.", "Pora va firibgarlikka qarshi kurash organi.", "Korrupsiyaga qarshi maxsus davlat agentligi."] },
+    { j: "Majburiy tibbiy sugʻurta", x: ["Ipoteka", "Pensiya", "Bandlik dasturi"], i: ["2021-yildan bosqichma-bosqich joriy etilgan.", "Sinov loyihasi Sirdaryo viloyatida.", "Davolanish xarajatlarini qoplovchi tizim."] },
+    { j: "Ipoteka", x: ["Mikrokredit", "Pensiya", "Nafaqa"], i: ["2007-yilda Markaziy bank huzurida jamgʻarma tuzilgan.", "2018-yilda maxsus kompaniya tashkil etilgan.", "Uy-joy sotib olish uchun uzoq muddatli kredit."] },
+    { j: "Sardoba", x: ["Chorvoq", "Tuyamoʻyin", "Orol"], i: ["Sirdaryo viloyatida joylashgan.", "2020-yil 1-mayda toʻgʻoni yorilgan.", "Suv ombori."] },
+    { j: "Sirdaryo", x: ["Xorazm", "Navoiy", "Surxondaryo"], i: ["Sardoba suv ombori shu yerda.", "2019-yil fevralda Prezident beshta tashabbusni shu yerda ilgari surgan.", "Majburiy tibbiy sugʻurta sinab koʻrilgan viloyat."] }
+  ],
+  voqealar: [
+    { t: "«Aholini ish bilan taʼminlash toʻgʻrisida»gi qonun qabul qilindi", v: 1992.5, y: "1992-yil" },
+    { t: "Kam taʼminlangan oilalarni himoya qilish farmoni chiqdi", v: 1994.64, y: "1994-yil 24-avgust" },
+    { t: "Bolali oilalarga yagona nafaqa joriy etildi", v: 1994.7, y: "1994-yil sentabr" },
+    { t: "«Fuqarolar sogʻligʻini saqlash toʻgʻrisida»gi qonun qabul qilindi", v: 1996.5, y: "1996-yil" },
+    { t: "«Umid» jamgʻarmasi tashkil etildi", v: 1997.5, y: "1997-yil" },
+    { t: "«Ona va bola skriningi» dasturi boshlandi", v: 1998.5, y: "1998-yil" },
+    { t: "«Zulfiya» mukofoti taʼsis etildi", v: 1999.44, y: "1999-yil 10-iyun" },
+    { t: "Ipoteka kreditlash jamgʻarmasi tuzildi", v: 2007.5, y: "2007-yil" },
+    { t: "11 ta ixtisoslashtirilgan tibbiyot markazi ochildi", v: 2009.5, y: "2009-yil" },
+    { t: "«Yoshlarga oid davlat siyosati toʻgʻrisida»gi qonun qabul qilindi", v: 2016.7, y: "2016-yil 14-sentabr" },
+    { t: "Korrupsiyaga qarshi kurashish qonuni qabul qilindi", v: 2017.01, y: "2017-yil 3-yanvar" },
+    { t: "Oʻzbekiston yoshlar ittifoqi tuzildi", v: 2017.49, y: "2017-yil 30-iyun" },
+    { t: "«El-yurt umidi» jamgʻarmasi tuzildi", v: 2018.73, y: "2018-yil 25-sentabr" },
+    { t: "Sardoba toʻgʻoni yorildi", v: 2020.33, y: "2020-yil 1-may" },
+    { t: "Korrupsiyaga qarshi kurashish agentligi tuzildi", v: 2020.49, y: "2020-yil 29-iyun" },
+    { t: "«Aholi bandligi toʻgʻrisida»gi qonun qabul qilindi", v: 2020.8, y: "2020-yil 20-oktabr" },
+    { t: "Ijtimoiy himoya yagona reyestri joriy etildi", v: 2021.62, y: "2021-yil 17-avgust" },
+    { t: "«Yangi Toshkent» qurilishi boshlandi", v: 2024.27, y: "2024-yil aprel" }
+  ],
+  sozlar: [
+    { s: "Mansabni shaxsiy manfaat uchun suiisteʼmol qilish", j: "KORRUPSIYA" },
+    { s: "Pul yoki sovgʻa evaziga ishni hal qilish", j: "PORAXOʻRLIK" },
+    { s: "Muhtoj oilalarga davlat toʻlovi", j: "NAFAQA" },
+    { s: "Keksalikda olinadigan toʻlov", j: "PENSIYA" },
+    { s: "Talabaga beriladigan oylik toʻlov", j: "STIPENDIYA" },
+    { s: "Uy-joy uchun uzoq muddatli kredit", j: "IPOTEKA" },
+    { s: "Kasallikni erta aniqlash tekshiruvi", j: "SKRINING" },
+    { s: "Ishga joylashganlik holati", j: "BANDLIK" },
+    { s: "Elektron roʻyxat, maʼlumotlar bazasi", j: "REYESTR" },
+    { s: "Yoshlar tashkilotining avvalgi nomi", j: "KAMOLOT" },
+    { s: "Kichik miqdordagi kredit", j: "MIKROKREDIT" },
+    { s: "Tibbiy xarajatni qoplovchi tizim: tibbiy …", j: "SUGʻURTA" },
+    { s: "Ommaviy tarqalgan yuqumli kasallik", j: "PANDEMIYA" },
+    { s: "Xotin-qizlar uchun davlat mukofoti nomi", j: "ZULFIYA" },
+    { s: "Ijtimoiy yordam daftari nomi: «… daftar»", j: "TEMIR" }
+  ],
+  taxminlar: [
+    { s: "1991-yil oxirida aholi necha million kishi boʻlgan (butun qismi)?", j: 20 },
+    { s: "2025-yil iyulda aholi necha million kishi boʻlgan (butun qismi)?", j: 38 },
+    { s: "1991-yilda kutilayotgan umr koʻrish necha yosh boʻlgan?", j: 66 },
+    { s: "2015-yilda kutilayotgan umr koʻrish necha yosh boʻlgan?", j: 73 },
+    { s: "1991-yilda har 1000 chaqaloqqa nechta bolalar oʻlimi toʻgʻri kelgan?", j: 34 },
+    { s: "2015-yilda bu koʻrsatkich nechtaga tushgan?", j: 11 },
+    { s: "2015-yilda bolalarning necha foizi mutlaqo sogʻlom tugʻilgan?", j: 92 },
+    { s: "2009-yilda nechta ixtisoslashtirilgan tibbiyot markazi ochilgan?", j: 11 },
+    { s: "2019-yilda parlamentda ayollar ulushi necha foiz boʻlgan?", j: 32 },
+    { s: "2004-yilda partiya roʻyxatlarida ayollar uchun minimal necha foiz belgilangan?", j: 30 },
+    { s: "30 yoshgacha yoshlar aholining necha foizini tashkil etadi?", j: 60 },
+    { s: "«El-yurt umidi» orqali necha ming yosh xorijda oʻqigan?", j: 2 },
+    { s: "2021-yilda necha ming kvartira va uy topshirilgan?", j: 45 },
+    { s: "«Yangi Toshkent» necha ming gektar maydonni egallashi rejalashtirilgan?", j: 20 },
+    { s: "Korrupsiyaga qarshi kurashish qonuni qaysi yili qabul qilingan?", j: 2017 }
+  ],
+  viselitsa: [
+    { s: "Mansabni suiisteʼmol qilish", j: "KORRUPSIYA" },
+    { s: "Muhtojlarga davlat toʻlovi", j: "NAFAQA" },
+    { s: "Keksalik toʻlovi", j: "PENSIYA" },
+    { s: "Talaba oylik toʻlovi", j: "STIPENDIYA" },
+    { s: "Uy-joy krediti", j: "IPOTEKA" },
+    { s: "Erta tekshiruv", j: "SKRINING" },
+    { s: "Ishga joylashganlik", j: "BANDLIK" },
+    { s: "Elektron roʻyxat", j: "REYESTR" },
+    { s: "Yoshlar tashkilotining avvalgi nomi", j: "KAMOLOT" },
+    { s: "Kichik kredit", j: "MIKROKREDIT" },
+    { s: "Ommaviy yuqumli kasallik", j: "PANDEMIYA" },
+    { s: "Qizlar mukofoti nomi", j: "ZULFIYA" }
+  ]
+};
