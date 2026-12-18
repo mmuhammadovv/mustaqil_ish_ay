@@ -30,21 +30,22 @@ decor = {}
 for m in re.finditer(r'^\s{4}(\w+): \[(.*)\],?$', core[core.index("const DECOR"):core.index("function scene")], re.M):
     decor[m.group(1)] = sorted(set(re.findall(r'\["(\w+)"', m.group(2))))
 
-def build(g, n, key):
+def build(g, n, key):  # n — yorliq: "2-mavzu" yoki "Mustaqil ish"; key — "3" yoki "bmt"
+    dk = "tarix" if key == "bmt" else "tarix" + key
     h = read(f"{OY}/{g}.html")
     title = re.search(r"<title>(.*?)</title>", h).group(1)
     b = boot.replace('f = q.get("fan"), m = q.get("mavzu")', f'f = "tarix", m = "{key}"')
     c = core.replace(core[core.index("const MAVZULAR"):core.index("\n", core.index("const MAVZULAR"))],
-                     f'const MAVZULAR = {{ tarix: [{{ k: "bmt", key: "tarix", q: "" }}, {{ k: "{key}", key: "tarix{key}", q: "{n}-mavzu" }}] }};')
+                     (f'const MAVZULAR = {{ tarix: [{{ k: "bmt", key: "tarix", q: "{n}" }}] }};' if key == "bmt" else f'const MAVZULAR = {{ tarix: [{{ k: "bmt", key: "tarix", q: "" }}, {{ k: "{key}", key: "{dk}", q: "{n}" }}] }};'))
     c = re.sub(r'const menu = [^;]+;', 'const menu = "#";', c)
     c = c.replace('const page = (location.pathname.split("/").pop() || "").replace(".html", "");', f'const page = "{g}";')
     c = c.replace('<a class="brand" href="../index.html" title="Bosh sahifa"><img src="../favicon.svg"', f'<a class="brand" href="#" title=""><img src="{fav}"')
     c = c.replace("${ASSET}rasm/registon.webp", "${window.__IMG.registon}").replace("${ASSET}rasm/${img}.webp", "${window.__IMG[img]}")
     imgs = {k: img(k) for k in ["registon"] + decor.get(g, decor["svetofor"])}
-    data = "".join(f"<script>\n{read(f'{OY}/savollar/{f}.js')}\n</script>\n" for f in [f"tarix{key}", "tarix-qoshimcha", f"tarix{key}-qoshimcha"])
-    data += f'<script>FANLAR.tarix{key}.mavzu = FANLAR.tarix{key}.mavzu.replace(/^\\d+-mavzu/, "{n}-mavzu");</script>\n'
+    data = "".join(f"<script>\n{read(f'{OY}/savollar/{f}.js')}\n</script>\n" for f in dict.fromkeys([dk, "tarix-qoshimcha", f"{dk}-qoshimcha"]))
+    if key != "bmt": data += f'<script>FANLAR.{dk}.mavzu = FANLAR.{dk}.mavzu.replace(/^\\d+-mavzu/, "{n}");</script>\n'
     h = h.replace('<link rel="icon" type="image/svg+xml" href="../favicon.svg">', f'<link rel="icon" type="image/svg+xml" href="{fav}">')
-    h = h.replace("<title>" + title + "</title>", f"<title>{title} — {n}-mavzu</title>")
+    h = h.replace("<title>" + title + "</title>", f"<title>{title} — {n}</title>")
     h = h.replace('<script src="assets/boot.js"></script>', f"<script>\n{b}\n</script>")
     h = h.replace('<link rel="stylesheet" href="assets/theme.css">', f"<style>\n{css}\n.top a.ib[href='#'], a.btn[href='#'] {{ display: none !important; }} a.brand[href='#'] {{ pointer-events: none; }}\n</style>")
     h = re.sub(r'<script src="savollar/[^"]+"></script>\n', "", h)
@@ -52,16 +53,24 @@ def build(g, n, key):
     assert 'src="assets/' not in h and 'src="savollar/' not in h, g
     return title, h
 
+def games(d, n, key):
+    for g in GAMES:
+        title, h = build(g, n, key)
+        fn = title.replace("?", "").replace(",", "").strip() + f" {n}.html"
+        open(os.path.join(d, fn), "w", encoding="utf-8").write(h)
+
 root = os.path.join(OUT, TOP)
 shutil.rmtree(root, ignore_errors=True)
 sems = {int(re.search(r"(\d+)-seminar", f).group(1)): f for f in os.listdir(SEM) if re.search(r"\d+-seminar\.(pptx|pdf)$", f)}
 for n, key in MAP.items():
     d = os.path.join(root, f"{n}-mavzu"); os.makedirs(d)
     if n in sems: shutil.copy(os.path.join(SEM, sems[n]), d)
-    for g in GAMES:
-        title, h = build(g, n, key)
-        fn = title.replace("?", "").replace(",", "").strip() + f" {n}-mavzu.html"
-        open(os.path.join(d, fn), "w", encoding="utf-8").write(h)
+    games(d, f"{n}-mavzu", key)
+# Mustaqil ish (BMT mavzusi): oʻyinlar + daftar uchun matn + himoya taqdimoti
+d = os.path.join(root, "Mustaqil ish"); os.makedirs(d)
+games(d, "Mustaqil ish", "bmt")
+for f in ["Tarix_mustaqil_ish.html", "BMT_himoya_chizilgan.pptx"]:
+    shutil.copy(os.path.join(ROOT, "alohida", f), d)
 zp = os.path.join(OUT, TOP + ".zip")
 with zipfile.ZipFile(zp, "w", zipfile.ZIP_DEFLATED) as z:
     for dp, _, fs in os.walk(root):
